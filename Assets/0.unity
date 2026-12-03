@@ -153,6 +153,28 @@ MonoBehaviour:
   rangedPrefab: {fileID: 0}
   minibossPrefab: {fileID: 0}
   bossPrefab: {fileID: 0}
+  caveMap: {fileID: 0}
+  caveTileWeights:
+  - 80
+  - 15
+  - 4
+  - 0.05
+  - 0.15
+  - 0.003
+  - 1
+  caveFloor: {fileID: 1292258584740589356, guid: 133c8fe43a7894e3d9503aaba8eff274, type: 3}
+  caveRock: {fileID: 21300000, guid: cc67722e49daf434e94087c07f84a079, type: 3}
+  caveRubble: {fileID: 3444443405206495302, guid: 634d3b8fbc1054b8b87eeff32e4afae0, type: 3}
+  caveBat: {fileID: -671583076500848588, guid: c40494794f54e4894a514b5eb5235e49, type: 3}
+  caveSpider: {fileID: 9146146451632101973, guid: 4050c44014e7b4110881c325d5759b36, type: 3}
+  caveMiniboss: {fileID: 6876270525075574830, guid: 6733c9c2e6c5546a2b38f52e8a8ff25a, type: 3}
+  caveBoss: {fileID: -5489869178252569772, guid: 50535df47f5784e7abac01048c7f14d9, type: 3}
+  caveBatPrefab: {fileID: 0}
+  caveSpiderPrefab: {fileID: 0}
+  caveMinibossPrefab: {fileID: 0}
+  caveBossPrefab: {fileID: 0}
+  enableDeveloperTools: 1
+  bossTeleportDistance: 6
   forestMap: {fileID: 0}
   lootTable: {fileID: 0}
   uiFont: {fileID: 12800000, guid: 585188cdc4600544eb408bee749e4b3a, type: 3}
@@ -167,7 +189,7 @@ MonoBehaviour:
   background: {fileID: 0}
   grass: {fileID: 7932798033344189819, guid: 77d99220e18c0447da983ddc5ca64cf4, type: 3}
   tree: {fileID: -8667466294985060184, guid: 74b2149618101405da36eb2e5d20c711, type: 3}
-  stump: {fileID: 4705881847378730582, guid: 4aabc5b3dadcc496d88c857f7283e6ab, type: 3}
+  stump: {fileID: 21300000, guid: 4aabc5b3dadcc496d88c857f7283e6ab, type: 3}
   playerArt: {fileID: 4334783836991956000, guid: 89f54dd50c6fa44a18286188112e4687, type: 3}
   chestArt: {fileID: -6834524911116659543, guid: ae67403366f70481699c29b90a5fc42e, type: 3}
   bossArt: {fileID: -2424553518018739129, guid: 315d8bef268b04ad99511378153c60d1, type: 3}
@@ -200,7 +222,7 @@ MonoBehaviour:
     range: 10
     bulletRange: 12
     attacksPerSecond: 1.5
-    sprite: {fileID: 6069509560950302513, guid: 5c9884920361e438ba9e77693e311efd, type: 3}
+    sprite: {fileID: 21300000, guid: 5c9884920361e438ba9e77693e311efd, type: 3}
   - name: Bow
     damage: 4
     range: 14
@@ -239,6 +261,11 @@ MonoBehaviour:
   dropAggro: 10
   pathRefreshSeconds: 0.75
   pathSearchBudget: 6000
+  stageSeconds: 60
+  firstStageEnemies: 8
+  extraEnemiesPerStage: 4
+  stageSpawnMinDistance: 8
+  stageSpawnMaxDistance: 14
 --- !u!4 &1414346686
 Transform:
   m_ObjectHideFlags: 0
