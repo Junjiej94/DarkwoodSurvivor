@@ -46,11 +46,10 @@ public partial class ForestGame
             var key = new Vector2Int(x, y);
             if (!dormant.TryGetValue(key, out Enemy enemy)) continue;
             dormant.Remove(key);
-            Sprite art = enemy.kind == 3 ? bossArt : enemy.kind == 2 ? miniArt : enemy.kind == 1 ? rangedArt : meleeArt;
+            Sprite art = EnemyArt(enemy.kind);
             Color tint = enemy.kind == 3 ? new Color(.7f, .1f, .24f) : enemy.kind == 2 ? new Color(.83f, .3f, .12f) :
                 enemy.kind == 1 ? new Color(.68f, .32f, .76f) : new Color(.8f, .22f, .28f);
-            ForestAnimatedActor prefab = enemy.kind == 3 ? bossPrefab : enemy.kind == 2 ? minibossPrefab :
-                enemy.kind == 1 ? rangedPrefab : meleePrefab;
+            ForestAnimatedActor prefab = EnemyPrefab(enemy.kind);
             enemy.animation = SpawnActor(prefab, enemy.point, enemy.Size, 2);
             enemy.art = enemy.animation ? enemy.animation.mainSprite : DrawSprite("Enemy", art, tint, enemy.point, enemy.Size, 2);
             enemies.Add(enemy);
@@ -68,7 +67,7 @@ public partial class ForestGame
             enemy.alerted = !sanctuary && distance <= (enemy.alerted ? Mathf.Max(aggro, dropAggro) : aggro);
             if (enemy.kind == 3)
                 enemy.art.color = time < enemy.barrierEnd ? new Color(.3f, .75f, 1) :
-                    bossArt ? Color.white : new Color(.7f, .1f, .24f);
+                    EnemyArt(3) ? Color.white : new Color(.7f, .1f, .24f);
             if (!enemy.alerted || dead) continue;
             float reach = enemy.kind == 0 ? 1.05f : enemy.kind == 1 ? 6 : enemy.kind + .3f;
             if (distance > reach)
@@ -104,7 +103,7 @@ public partial class ForestGame
     }
 
     void EnemyShot(Enemy enemy, Vector2 direction, int damage) =>
-        SpawnShot(enemy.point, direction, damage, 12, false, new Color(1, .2f, .48f), enemy.kind >= 2);
+        SpawnShot(enemy.point, direction, damage, 12, false, InCave ? new Color(.6f, .8f, .85f) : new Color(1, .2f, .48f), enemy.kind >= 2);
 
     Enemy Aim(float range, bool priority)
     {

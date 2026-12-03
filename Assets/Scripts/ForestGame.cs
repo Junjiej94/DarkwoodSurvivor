@@ -5,7 +5,7 @@ using Random = UnityEngine.Random;
 
 public partial class ForestGame : MonoBehaviour
 {
-    const int Rows = 400, Columns = 600;
+    const int Rows = 250, Columns = 375;
     const int PlayerFramesPerRow = 4;
     const float PlayerWalkFramesPerSecond = 8f, PlayerActionSeconds = .42f;
     static readonly KeyCode[] NumberKeys = { KeyCode.Alpha1, KeyCode.Alpha2, KeyCode.Alpha3 };
@@ -92,6 +92,7 @@ public partial class ForestGame : MonoBehaviour
         view.backgroundColor = new Color(.09f, .16f, .12f);
         solid = MakeSprite(false);
         ringSprite = MakeSprite(true);
+        LoadCaveArt();
         LoadPlayerAnimation();
         ReadLoot();
         Restart();
@@ -150,11 +151,14 @@ public partial class ForestGame : MonoBehaviour
         playerActionEnd = 0;
         paused = dead = won = false;
         choosing = true;
+        developerStatus = "";
+        ResetStages();
         BuildRoom();
     }
 
     void Update()
     {
+        if (HandleDeveloperInput()) return;
         if (dead || won)
         {
             if (Input.GetKeyDown(KeyCode.R)) Restart();
@@ -172,12 +176,12 @@ public partial class ForestGame : MonoBehaviour
 
         float dt = Mathf.Min(Time.deltaTime, .05f);
         time += dt;
+        TickStages(Time.deltaTime);
         if (Input.GetKeyDown(KeyCode.Tab)) tooltip = tooltip == 4 ? -1 : tooltip + 1;
         Vector2 move = new Vector2(Axis(KeyCode.A, KeyCode.D), Axis(KeyCode.S, KeyCode.W)).normalized;
         bool moving = move != Vector2.zero;
         if (moving) lastMove = move;
         position = Move(position, move * (walkSpeed + (time < staminaEnd ? staminaSpeedBonus : 0)) * dt, .32f);
-        if (moving) ResetShield();
         TickEnemies(dt);
         TickShots(dt);
         if (dead) return;

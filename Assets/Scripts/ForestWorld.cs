@@ -38,6 +38,7 @@ public partial class ForestGame
         backdrop = null;
         lastWakeCell = new Vector2Int(-100, -100);
         ReadMap();
+        view.backgroundColor = InCave ? new Color(.035f, .035f, .065f) : new Color(.09f, .16f, .12f);
         var spawn = new Vector2Int(Random.Range((Columns - 350) / 2, (Columns - 350) / 2 + 350),
             Random.Range((Rows - 200) / 2, (Rows - 200) / 2 + 200));
         safe = new RectInt(spawn.x - 5, spawn.y - 2, 10, 5);
@@ -97,10 +98,9 @@ public partial class ForestGame
             chests.Add(new Chest { point = Point(intro), tier = 0 });
             AddDrop("fireball", Point(spawn + Vector2Int.right * 3), 1);
         }
-        if (background) backdrop = DrawSprite("Background", background, Color.white, position, 50, -2);
+        if (background && !InCave) backdrop = DrawSprite("Background", background, Color.white, position, 50, -2);
         hero = DrawSprite("Player", playerArt, Color.cyan, position, 1, 3);
-        // The original player image is much larger than the individual animation frames, so repaint once
-        // with an animation frame to calculate the renderer's world scale from the active sprite.
+        // Size the renderer from an animation frame, matching the player's custom animation system.
         if (playerAnimationFrames != null) Paint(hero, playerAnimationFrames[0], Color.cyan, position, 1);
         ward = DrawSprite("Ward", ringSprite, Color.white, position, wardRadius * 2, 5);
         ward.color = new Color(.3f, .9f, 1, .8f);
@@ -109,8 +109,8 @@ public partial class ForestGame
         for (int y = 0; y < ViewHeight; y++)
         for (int x = 0; x < ViewWidth; x++)
         {
-            terrain[y, x] = DrawSprite("Terrain", grass, Color.green, position, 1, 0);
-            ground[y, x] = DrawSprite("Ground Under Tree", grass, new Color(.24f, .47f, .28f), position, 1, -1);
+            terrain[y, x] = DrawSprite("Terrain", FloorArt, Color.green, position, 1, 0);
+            ground[y, x] = DrawSprite("Ground Under Tree", FloorArt, new Color(.24f, .47f, .28f), position, 1, -1);
             ground[y, x].enabled = false;
         }
         centerTile = new Vector2Int(-100, -100);
@@ -119,11 +119,12 @@ public partial class ForestGame
 
     void ReadMap()
     {
-        if (forestMap && room == 1)
+        TextAsset sourceMap = InCave ? caveMap : room == 1 ? forestMap : null;
+        if (sourceMap)
         {
             try
             {
-                using var reader = new StringReader(forestMap.text);
+                using var reader = new StringReader(sourceMap.text);
                 for (int y = 0; y < Rows; y++)
                 {
                     string line = reader.ReadLine();
@@ -145,7 +146,7 @@ public partial class ForestGame
         }
 
         float[] weights = new float[6];
-        Array.Copy(tileWeights, weights, Mathf.Min(weights.Length, tileWeights.Length));
+        Array.Copy(GenerationWeights, weights, Mathf.Min(weights.Length, GenerationWeights.Length));
         for (int y = 0; y < Rows; y++)
         for (int x = 0; x < Columns; x++)
             tiles[y, x] = (byte)Mathf.Max(0, Roll(weights));
@@ -160,14 +161,15 @@ public partial class ForestGame
         {
             if (x != 20 && y != 20 && x != Columns - 21 && y != Rows - 21) continue;
             var cell = new Vector2Int(x, y);
+            if (new RectInt(x - 4, y - 4, 9, 9).Overlaps(safeWall)) continue;
             eligible.Add(cell);
             if (tiles[y, x] == 6) authored.Add(cell);
         }
         if (authored.Count > 0) return authored[Random.Range(0, authored.Count)];
         var candidates = new List<Vector2Int>();
-        float bossWeight = tileWeights.Length > 6 ? tileWeights[6] : 0;
+        float bossWeight = GenerationWeights.Length > 6 ? GenerationWeights[6] : 0;
         float total = Mathf.Max(0, bossWeight);
-        for (int i = 0; i < Mathf.Min(6, tileWeights.Length); i++) total += Mathf.Max(0, tileWeights[i]);
+        for (int i = 0; i < Mathf.Min(6, GenerationWeights.Length); i++) total += Mathf.Max(0, GenerationWeights[i]);
         foreach (Vector2Int cell in eligible)
             if (bossWeight > 0 && Random.value * total < bossWeight) candidates.Add(cell);
         var pool = candidates.Count > 0 ? candidates : eligible;
@@ -239,9 +241,9 @@ public partial class ForestGame
                 if (code == 1 || code == 2)
                 {
                     ground[y, x].enabled = true;
-                    Paint(ground[y, x], grass, new Color(.24f, .47f, .28f), Point(tile), 1);
+                    Paint(ground[y, x], FloorArt, new Color(.24f, .47f, .28f), Point(tile), 1);
                 }
-                Sprite art = code == 1 ? tree : code == 2 ? stump : grass;
+                Sprite art = code == 1 ? ObstacleArt : code == 2 ? ClearedArt : FloorArt;
                 Color tint = code == 1 ? new Color(.09f, .28f, .15f) :
                     code == 2 ? new Color(.34f, .32f, .16f) : new Color(.24f, .47f, .28f);
                 if (background && !art && code != 1 && code != 2) tint.a = .55f;

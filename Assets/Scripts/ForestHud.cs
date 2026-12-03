@@ -18,12 +18,13 @@ public partial class ForestGame
         {
             DrawMarkers(width, height, scale);
             string status = opening != null ? $"Unlocking tier {opening.tier + 1}  {progress:0.0}/{chestSeconds[opening.tier]:0.0}s" :
-                chopEnd > 0 ? $"Chopping  {chopEnd - time:0.0}s" :
+                chopEnd > 0 ? $"{(InCave ? "Mining" : "Chopping")}  {chopEnd - time:0.0}s" :
                 portal && Vector2.Distance(position, Point(bossTile)) <= 1.4f ? "F  Enter portal" :
                 NearbyPrompt();
             if (status.Length > 0) CenterLabel(new Rect(width / 2 - 200, height - 118, 400, 24), status);
         }
         if (choosing || paused || dead || won) DrawOverlay(width, height);
+        DrawDeveloperPanel(width);
     }
 
     void DrawEnemyHealthBars(float width, float height, float scale)
@@ -53,7 +54,9 @@ public partial class ForestGame
         GUI.Label(new Rect(width - 190, 15, 100, 28), $"Gold  {gold}");
         if (GUI.Button(new Rect(width - 86, 15, 72, 27), paused ? "Resume" : "Pause") && !dead && !won)
             paused = !paused;
-        CenterLabel(new Rect(width / 2 - 80, 16, 160, 25), $"Room {room} / 3");
+        CenterLabel(new Rect(width / 2 - 80, 16, 160, 25), $"{RoomName} {room}/3 · Stage {stage}");
+        CenterLabel(new Rect(width / 2 - 120, 42, 240, 25),
+            $"Next stage in {Mathf.CeilToInt(Mathf.Max(0, stageRemaining))} s");
     }
 
     static void Bar(float y, string name, int value, int max, Color color)
