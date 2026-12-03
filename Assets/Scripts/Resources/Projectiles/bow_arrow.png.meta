@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 87ad43970e94f47e9a759166bbb7907a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8195387207496859836
+    second: bow_arrow_0
+  - first:
+      213: 4570680886302921222
+    second: bow_arrow_1
+  - first:
+      213: 8459105133772985472
+    second: bow_arrow_2
+  - first:
+      213: -5635124536117456093
+    second: bow_arrow_3
+  - first:
+      213: 1145308381766971358
+    second: bow_arrow_4
+  - first:
+      213: 6274779936466276906
+    second: bow_arrow_5
+  - first:
+      213: 1561867911920779509
+    second: bow_arrow_6
+  - first:
+      213: 7683200889084193699
+    second: bow_arrow_7
+  - first:
+      213: 6083463573949487792
+    second: bow_arrow_8
+  - first:
+      213: 6499493750746612211
+    second: bow_arrow_9
+  - first:
+      213: 8075563652301829669
+    second: bow_arrow_10
+  - first:
+      213: 126346413471684213
+    second: bow_arrow_11
+  - first:
+      213: -8216465871047411095
+    second: bow_arrow_12
+  - first:
+      213: 3865963969977497572
+    second: bow_arrow_13
+  - first:
+      213: -4778783702032418095
+    second: bow_arrow_14
+  - first:
+      213: 6422346162604151760
+    second: bow_arrow_15
+  - first:
+      213: 2924237734809987339
+    second: bow_arrow_16
+  - first:
+      213: 821326350917983990
+    second: bow_arrow_17
+  - first:
+      213: -119907990768902255
+    second: bow_arrow_18
+  - first:
+      213: 7586893361356221760
+    second: bow_arrow_19
+  - first:
+      213: 6967474394237475095
+    second: bow_arrow_20
+  - first:
+      213: 3317830699013764383
+    second: bow_arrow_21
+  - first:
+      213: 4884246054823759756
+    second: bow_arrow_22
+  - first:
+      213: 2393742173503759861
+    second: bow_arrow_23
+  - first:
+      213: -4102775036819957803
+    second: bow_arrow_24
+  - first:
+      213: 6926769659845058960
+    second: bow_arrow_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bow_arrow_0
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 628
+        width: 95
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb081a38e3ddbb170800000000000000
+      internalID: 8195387207496859836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 650
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602d0c1bc025e6f30800000000000000
+      internalID: 4570680886302921222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_2
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 643
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084d8380d47c46570800000000000000
+      internalID: 8459105133772985472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_3
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 641
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32391af27140cc1b0800000000000000
+      internalID: -5635124536117456093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_4
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 629
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf6f75b7e3f4ef00800000000000000
+      internalID: 1145308381766971358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_5
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 616
+        width: 110
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2212d46b1f741750800000000000000
+      internalID: 6274779936466276906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_6
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 642
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f08e1c379edca510800000000000000
+      internalID: 1561867911920779509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_7
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 32
+        width: 2022
+        height: 604
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab24d3508630aa60800000000000000
+      internalID: 7683200889084193699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_8
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 565
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba994193edcc6450800000000000000
+      internalID: 6083463573949487792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_9
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 564
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f18f196127d23a50800000000000000
+      internalID: 6499493750746612211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_10
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 564
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526b1880b5a221070800000000000000
+      internalID: 8075563652301829669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_11
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 562
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576df95c46fd0c100800000000000000
+      internalID: 126346413471684213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_12
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 548
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a391fa2df39fd80800000000000000
+      internalID: -8216465871047411095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_13
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 546
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7b7f87fb9a6a530800000000000000
+      internalID: 3865963969977497572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_14
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 546
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da7ee5ca895eadb0800000000000000
+      internalID: -4778783702032418095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_15
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 547
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d31d9ecec1c02950800000000000000
+      internalID: 6422346162604151760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_16
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 528
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09642ef9baf49820800000000000000
+      internalID: 2924237734809987339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_17
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 538
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe522fe6ffe56b00800000000000000
+      internalID: 821326350917983990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_18
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 449
+        width: 69
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f1d745150065ef0800000000000000
+      internalID: -119907990768902255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_19
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 278
+        width: 18
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d2868a05f0a4960800000000000000
+      internalID: 7586893361356221760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_20
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 240
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719972adb0171b060800000000000000
+      internalID: 6967474394237475095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_21
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 160
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15f99f217d4b0e20800000000000000
+      internalID: 3317830699013764383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_22
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 159
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f8f55b8e358c340800000000000000
+      internalID: 4884246054823759756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_23
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 150
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5209ff2d7483120800000000000000
+      internalID: 2393742173503759861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_24
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 144
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7910967d30017c0800000000000000
+      internalID: -4102775036819957803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_arrow_25
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 112
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091a4085e44d02060800000000000000
+      internalID: 6926769659845058960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bow_arrow_0: 8195387207496859836
+      bow_arrow_1: 4570680886302921222
+      bow_arrow_10: 8075563652301829669
+      bow_arrow_11: 126346413471684213
+      bow_arrow_12: -8216465871047411095
+      bow_arrow_13: 3865963969977497572
+      bow_arrow_14: -4778783702032418095
+      bow_arrow_15: 6422346162604151760
+      bow_arrow_16: 2924237734809987339
+      bow_arrow_17: 821326350917983990
+      bow_arrow_18: -119907990768902255
+      bow_arrow_19: 7586893361356221760
+      bow_arrow_2: 8459105133772985472
+      bow_arrow_20: 6967474394237475095
+      bow_arrow_21: 3317830699013764383
+      bow_arrow_22: 4884246054823759756
+      bow_arrow_23: 2393742173503759861
+      bow_arrow_24: -4102775036819957803
+      bow_arrow_25: 6926769659845058960
+      bow_arrow_3: -5635124536117456093
+      bow_arrow_4: 1145308381766971358
+      bow_arrow_5: 6274779936466276906
+      bow_arrow_6: 1561867911920779509
+      bow_arrow_7: 7683200889084193699
+      bow_arrow_8: 6083463573949487792
+      bow_arrow_9: 6499493750746612211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

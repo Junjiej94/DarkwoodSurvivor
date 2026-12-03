@@ -13,8 +13,11 @@ public partial class ForestGame : MonoBehaviour
     static readonly string[] PassiveNames = { "Magnet", "Vitality", "Quick Shield" };
     static readonly string[] PlayerAnimationRows = {
         "walk_down", "walk_up", "walk_left", "walk_right",
-        "sword", "sword_up", "sword_left", "sword_right", "bow", "staff"
+        "sword", "sword_up", "sword_left", "sword_right",
+        "bow", "bow_up", "bow_left", "bow_right",
+        "staff", "staff_up", "staff_left", "staff_right"
     };
+    const int BowRowStart = 8, StaffRowStart = 12;
 
     [Serializable] public class Weapon
     {
@@ -42,6 +45,8 @@ public partial class ForestGame : MonoBehaviour
     [Header("World")]
     public TextAsset forestMap;
     public TextAsset lootTable;
+    [Header("UI")]
+    public Font uiFont;
     [Tooltip("Grass, tree, stump, chest, enemy spawner, miniboss, boss. Boss weight selects its location, never its count.")]
     public float[] tileWeights = { 80, 15, 4, .05f, .15f, .003f, 1 };
     public Sprite background, grass, tree, stump, playerArt, chestArt, bossArt, miniArt, meleeArt, rangedArt;
@@ -236,30 +241,37 @@ public partial class ForestGame : MonoBehaviour
         Enemy target = Aim(weapon.range, false);
         Vector2 direction = Direction(target);
         if (slots[selected] == 0) TriggerPlayerAction(SwordRow(direction));
-        else if (slots[selected] == 1) TriggerPlayerAction(9);
-        else if (slots[selected] == 2) TriggerPlayerAction(8);
+        else if (slots[selected] == 1) TriggerPlayerAction(StaffRow(direction));
+        else if (slots[selected] == 2) TriggerPlayerAction(BowRow(direction));
         nextShot = time + 1 / weapon.attacksPerSecond;
         ResetShield();
         if (slots[selected] == 0)
         {
             if (target != null && Vector2.Distance(position, target.point) <= weapon.bulletRange)
                 DamageEnemy(target, weapon.damage);
-            SpawnShot(position, direction, 0, .65f, true, new Color(1, .95f, .65f));
+            SpawnShot(position, direction, 0, .65f, true, new Color(1, .95f, .65f), visible: false);
         }
+        else if (slots[selected] == 1)
+            SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.white, false,
+                ProjectileSprite("Projectiles/staff_magic_orb", ref staffMagicOrb), .35f);
+        else if (slots[selected] == 2)
+            SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.white, false,
+                ProjectileSprite("Projectiles/bow_arrow", ref bowArrow), .8f, true);
         else SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.yellow);
     }
 
     void Cast()
     {
         if (active < 0 || time < spellReady[active] || mana < spells[active].mana) return;
-        TriggerPlayerAction(9);
+        Vector2 direction = Direction(Aim(fireballRange, true));
+        TriggerPlayerAction(StaffRow(direction));
         mana -= spells[active].mana;
         spellReady[active] = time + spells[active].cooldown;
         ResetShield();
         switch (active)
         {
             case 0: wardCenter = position; wardEnd = time + wardSeconds; break;
-            case 1: SpawnShot(position, Direction(Aim(fireballRange, true)), fireballDamage, fireballRange, true, new Color(1, .35f, .12f)); break;
+            case 1: SpawnShot(position, direction, fireballDamage, fireballRange, true, new Color(1, .35f, .12f)); break;
             case 2: hp = Mathf.Min(maxHp, hp + 5); break;
         }
     }
@@ -275,7 +287,10 @@ public partial class ForestGame : MonoBehaviour
         for (int row = 0; row < PlayerAnimationRows.Length; row++)
         for (int column = 0; column < PlayerFramesPerRow; column++)
         {
-            string path = "PlayerAnimationV2/" + PlayerAnimationRows[row] + "_" + column;
+            bool directionalWeapon = row >= BowRowStart;
+            string path = directionalWeapon
+                ? "PlayerAnimationV2/" + (row < StaffRowStart ? "bow_directional" : "staff_directional")
+                : "PlayerAnimationV2/" + PlayerAnimationRows[row] + "_" + column;
             Texture2D texture = Resources.Load<Texture2D>(path);
             if (!texture || texture.width != texture.height)
             {
@@ -286,9 +301,13 @@ public partial class ForestGame : MonoBehaviour
             }
             texture.filterMode = FilterMode.Point;
             texture.wrapMode = TextureWrapMode.Clamp;
+            int direction = row % PlayerFramesPerRow;
+            float cellSize = directionalWeapon ? texture.width / (float)PlayerFramesPerRow : texture.width;
+            float cellY = directionalWeapon ? texture.height - (direction + 1) * cellSize : 0;
             playerAnimationFrames[row * PlayerFramesPerRow + column] = Sprite.Create(texture,
-                new Rect(0, 0, texture.width, texture.height),
-                new Vector2(.5f, 0), texture.width);
+                new Rect(directionalWeapon ? column * cellSize : 0, cellY, cellSize,
+                    directionalWeapon ? cellSize : texture.height),
+                new Vector2(.5f, 0), directionalWeapon ? cellSize : texture.width);
         }
     }
 
@@ -322,6 +341,8 @@ public partial class ForestGame : MonoBehaviour
 
     // Sword rows immediately follow the four walking rows: down, up, left, right.
     static int SwordRow(Vector2 direction) => 4 + FacingRow(direction);
+    static int BowRow(Vector2 direction) => BowRowStart + FacingRow(direction);
+    static int StaffRow(Vector2 direction) => StaffRowStart + FacingRow(direction);
 
     void TriggerPlayerAction(int row)
     {

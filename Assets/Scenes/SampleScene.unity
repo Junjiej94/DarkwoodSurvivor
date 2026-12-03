@@ -255,8 +255,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44eb0a975a2704748823ae84c70b2212, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ForestGame
+  playerPrefab: {fileID: 0}
+  meleePrefab: {fileID: 0}
+  rangedPrefab: {fileID: 0}
+  minibossPrefab: {fileID: 0}
+  bossPrefab: {fileID: 0}
   forestMap: {fileID: 0}
   lootTable: {fileID: 0}
+  uiFont: {fileID: 12800000, guid: 585188cdc4600544eb408bee749e4b3a, type: 3}
   tileWeights:
   - 80
   - 15
@@ -338,6 +344,8 @@ MonoBehaviour:
   - 4
   aggro: 10
   dropAggro: 16
+  pathRefreshSeconds: 0.75
+  pathSearchBudget: 6000
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
