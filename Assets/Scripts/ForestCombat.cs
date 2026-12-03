@@ -25,6 +25,8 @@ public partial class ForestGame
         public SpriteRenderer art;
     }
 
+    Sprite bowArrow, staffMagicOrb;
+
     Enemy NewEnemy(Vector2Int cell, int kind)
     {
         int health = (kind == 3 ? 120 : kind == 2 ? 42 : kind == 1 ? 10 : 12)
@@ -123,11 +125,33 @@ public partial class ForestGame
         return closest;
     }
 
-    void SpawnShot(Vector2 origin, Vector2 direction, int damage, float range, bool friendly, Color color, bool destroysTrees = false)
+    Sprite ProjectileSprite(string path, ref Sprite cache)
+    {
+        if (cache) return cache;
+        Texture2D texture = Resources.Load<Texture2D>(path);
+        if (!texture)
+        {
+            Debug.LogWarning("Projectile sprite is missing: " + path, this);
+            return null;
+        }
+        texture.filterMode = FilterMode.Point;
+        texture.wrapMode = TextureWrapMode.Clamp;
+        cache = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height),
+            Vector2.one * .5f, texture.width);
+        return cache;
+    }
+
+    void SpawnShot(Vector2 origin, Vector2 direction, int damage, float range, bool friendly, Color color,
+        bool destroysTrees = false, Sprite projectileSprite = null, float projectileSize = .18f,
+        bool rotateWithDirection = false, bool visible = true)
     {
         if (direction == Vector2.zero) direction = Vector2.right;
-        shots.Add(new Shot { direction = direction, remaining = range, damage = damage, friendly = friendly, destroysTrees = destroysTrees,
-            art = DrawSprite("Projectile", null, color, origin, damage == fireballDamage ? .35f : .18f, 4) });
+        float size = projectileSprite ? projectileSize : damage == fireballDamage ? .35f : .18f;
+        SpriteRenderer art = DrawSprite("Projectile", projectileSprite, color, origin, size, 4);
+        art.enabled = visible;
+        if (rotateWithDirection) art.transform.rotation = Quaternion.Euler(0, 0, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg);
+        shots.Add(new Shot { direction = direction, remaining = range, damage = damage, friendly = friendly,
+            destroysTrees = destroysTrees, art = art });
     }
 
     void TickShots(float dt)

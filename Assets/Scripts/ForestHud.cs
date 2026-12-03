@@ -7,6 +7,7 @@ public partial class ForestGame
     void OnGUI()
     {
         if (!view || !hero) return;
+        if (uiFont) GUI.skin.font = uiFont;
         float scale = Mathf.Min(Screen.width / 960f, Screen.height / 540f);
         if (scale <= 0) return;
         GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
@@ -83,7 +84,7 @@ public partial class ForestGame
             Icon(art, new Rect(area.x + 30, area.y + 8, 32, 32));
             CenterLabel(new Rect(area.x, area.y + 40, area.width, 18), label);
             string key = i == 0 ? "Passive" : i == 4 ? "E" : i.ToString();
-            if (i == 4 && id >= 0) key += $"  ·  {spells[id].mana} mana";
+            if (i == 4 && id >= 0) key += $"  -  {spells[id].mana} mana";
             CenterLabel(new Rect(area.x, area.y + 57, area.width, 16), key);
             GUI.color = original;
             if (tooltip == i && !choosing && !paused && !dead && !won)
@@ -109,10 +110,10 @@ public partial class ForestGame
         {
             string effect = id == 0 ? $"Static ward for {wardSeconds:0.##}s. Invincible inside." :
                 id == 1 ? $"{fireballDamage} damage. Prioritizes nearby elites." : "Restores up to 5 HP.";
-            return $"{ActiveNames[id]} · {spells[id].mana} mana · {spells[id].cooldown:0.##}s cooldown\n{effect}";
+            return $"{ActiveNames[id]} - {spells[id].mana} mana - {spells[id].cooldown:0.##}s cooldown\n{effect}";
         }
         Weapon weapon = weapons[id];
-        return $"{weapon.name} · {weapon.damage} damage\nAim {weapon.range} blocks · Travel {weapon.bulletRange}\n{weapon.attacksPerSecond:0.##} attacks per second";
+        return $"{weapon.name} - {weapon.damage} damage\nAim {weapon.range} blocks - Travel {weapon.bulletRange}\n{weapon.attacksPerSecond:0.##} attacks per second";
     }
 
     string NearbyPrompt()
@@ -124,7 +125,7 @@ public partial class ForestGame
                 return "F  Pick up " + (weapon >= 0 ? weapons[weapon].name : drop.id);
             }
         Chest chest = NearestChest(1.4f);
-        return chest == null ? "" : $"Hold F  ·  Tier {chest.tier + 1} chest";
+        return chest == null ? "" : $"Hold F  -  Tier {chest.tier + 1} chest";
     }
 
     void DrawMarkers(float width, float height, float scale)
@@ -160,12 +161,12 @@ public partial class ForestGame
         bool edge = ratio > 1;
         if (edge) target = center + direction / ratio;
         string arrow = Mathf.Abs(direction.x) > Mathf.Abs(direction.y) ?
-            (direction.x > 0 ? "▶" : "◀") : (direction.y > 0 ? "▼" : "▲");
+            (direction.x > 0 ? ">" : "<") : (direction.y > 0 ? "v" : "^");
         var area = new Rect(target.x - 62, target.y - 12, 124, 24);
         Fill(area, PanelColor);
         Color original = GUI.contentColor;
         GUI.contentColor = color;
-        CenterLabel(area, $"{(edge ? arrow : "▼")} {label} {Vector2.Distance(position, point):0}");
+        CenterLabel(area, $"{(edge ? arrow : "v")} {label} {Vector2.Distance(position, point):0}");
         GUI.contentColor = original;
     }
 
@@ -180,8 +181,8 @@ public partial class ForestGame
                 float x = width / 2 - 305 + i * 208, y = height / 2 - 75;
                 Fill(new Rect(x, y, 194, 152), PanelColor);
                 Icon(weapons[i].sprite, new Rect(x + 73, y + 10, 48, 48));
-                CenterLabel(new Rect(x, y + 62, 194, 30), $"{i + 1}  ·  {weapons[i].name}");
-                CenterLabel(new Rect(x, y + 94, 194, 24), $"{weapons[i].damage} damage  ·  {weapons[i].range} range");
+                CenterLabel(new Rect(x, y + 62, 194, 30), $"{i + 1}  -  {weapons[i].name}");
+                CenterLabel(new Rect(x, y + 94, 194, 24), $"{weapons[i].damage} damage  -  {weapons[i].range} range");
                 CenterLabel(new Rect(x, y + 118, 194, 24), $"{weapons[i].attacksPerSecond:0.##} attacks / second");
             }
             CenterLabel(new Rect(0, height / 2 + 95, width, 28), "Press 1, 2, or 3");

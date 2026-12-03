@@ -177,6 +177,7 @@ MonoBehaviour:
   bossTeleportDistance: 6
   forestMap: {fileID: 0}
   lootTable: {fileID: 0}
+  uiFont: {fileID: 12800000, guid: 585188cdc4600544eb408bee749e4b3a, type: 3}
   tileWeights:
   - 80
   - 15

@@ -1,0 +1,1796 @@
+fileFormatVersion: 2
+guid: 71f622558f1a149eb8f9d1cf11adf4d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4662673794875693742
+    second: bow_directional_0
+  - first:
+      213: 5605872589062631331
+    second: bow_directional_1
+  - first:
+      213: 743785285610645253
+    second: bow_directional_2
+  - first:
+      213: -3793936069201286025
+    second: bow_directional_3
+  - first:
+      213: -7913362617330676134
+    second: bow_directional_4
+  - first:
+      213: -3750948732106263996
+    second: bow_directional_5
+  - first:
+      213: 1649509365295556602
+    second: bow_directional_6
+  - first:
+      213: 3773339606357822618
+    second: bow_directional_7
+  - first:
+      213: 4864635507690033036
+    second: bow_directional_8
+  - first:
+      213: -6098002730877241328
+    second: bow_directional_9
+  - first:
+      213: -6248608380801171953
+    second: bow_directional_10
+  - first:
+      213: -2819371922819302892
+    second: bow_directional_11
+  - first:
+      213: -4996446806594679165
+    second: bow_directional_12
+  - first:
+      213: 3833474042342931409
+    second: bow_directional_13
+  - first:
+      213: -3245007839909591237
+    second: bow_directional_14
+  - first:
+      213: 4884508194434595093
+    second: bow_directional_15
+  - first:
+      213: -8672639989221057408
+    second: bow_directional_16
+  - first:
+      213: 4407334210523493643
+    second: bow_directional_17
+  - first:
+      213: 3648838808432272846
+    second: bow_directional_18
+  - first:
+      213: -127567870242255276
+    second: bow_directional_19
+  - first:
+      213: -6639921048944293212
+    second: bow_directional_20
+  - first:
+      213: 2493066530609274682
+    second: bow_directional_21
+  - first:
+      213: -7220496742560566971
+    second: bow_directional_22
+  - first:
+      213: -3330397081007546100
+    second: bow_directional_23
+  - first:
+      213: 4941990903358856802
+    second: bow_directional_24
+  - first:
+      213: -5358819755291929885
+    second: bow_directional_25
+  - first:
+      213: -4947635340989139732
+    second: bow_directional_26
+  - first:
+      213: -1943671255993424731
+    second: bow_directional_27
+  - first:
+      213: -5683168343341332648
+    second: bow_directional_28
+  - first:
+      213: -3873629618857093475
+    second: bow_directional_29
+  - first:
+      213: 4737182918301097221
+    second: bow_directional_30
+  - first:
+      213: 7433114114196125873
+    second: bow_directional_31
+  - first:
+      213: 6405529752785719448
+    second: bow_directional_32
+  - first:
+      213: -3008581450584716616
+    second: bow_directional_33
+  - first:
+      213: 995595124709834154
+    second: bow_directional_34
+  - first:
+      213: 5210769214719934159
+    second: bow_directional_35
+  - first:
+      213: -5232980645293568691
+    second: bow_directional_36
+  - first:
+      213: -561707104744204053
+    second: bow_directional_37
+  - first:
+      213: -1655667129852557282
+    second: bow_directional_38
+  - first:
+      213: 6010514862090405187
+    second: bow_directional_39
+  - first:
+      213: 792450096633209977
+    second: bow_directional_40
+  - first:
+      213: -8047341989694945151
+    second: bow_directional_41
+  - first:
+      213: -1897636924772418894
+    second: bow_directional_42
+  - first:
+      213: -1564639220219486398
+    second: bow_directional_43
+  - first:
+      213: -5351415729357224726
+    second: bow_directional_44
+  - first:
+      213: -4723395491251687092
+    second: bow_directional_45
+  - first:
+      213: -1792520261867223884
+    second: bow_directional_46
+  - first:
+      213: -522196629873321822
+    second: bow_directional_47
+  - first:
+      213: 5833707322463392340
+    second: bow_directional_48
+  - first:
+      213: -5023727184193039885
+    second: bow_directional_49
+  - first:
+      213: -2003230619012598351
+    second: bow_directional_50
+  - first:
+      213: -6971989502955108334
+    second: bow_directional_51
+  - first:
+      213: -7316451765149722351
+    second: bow_directional_52
+  - first:
+      213: 8713990447571187875
+    second: bow_directional_53
+  - first:
+      213: 2941750310062090713
+    second: bow_directional_54
+  - first:
+      213: 5538045065395398777
+    second: bow_directional_55
+  - first:
+      213: 7405770874625224673
+    second: bow_directional_56
+  - first:
+      213: 6348639409201201396
+    second: bow_directional_57
+  - first:
+      213: 531344211580624558
+    second: bow_directional_58
+  - first:
+      213: -2833609429021187005
+    second: bow_directional_59
+  - first:
+      213: -750675589575073839
+    second: bow_directional_60
+  - first:
+      213: -8958095162878560145
+    second: bow_directional_61
+  - first:
+      213: -115678274176631072
+    second: bow_directional_62
+  - first:
+      213: 3502176833312863923
+    second: bow_directional_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bow_directional_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 931
+        width: 266
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25569e033eada4fb0800000000000000
+      internalID: -4662673794875693742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1180
+        width: 15
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af6d272b6f0ccd40800000000000000
+      internalID: 5605872589062631331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_2
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1215
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5072cf9c6c4725a00800000000000000
+      internalID: 743785285610645253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 622
+        width: 347
+        height: 616
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c27b60f3b395bc0800000000000000
+      internalID: -3793936069201286025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_4
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1211
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e462750a61e2290800000000000000
+      internalID: -7913362617330676134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_5
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1227
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442ba146004f1fbc0800000000000000
+      internalID: -3750948732106263996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_6
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1169
+        width: 31
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af72f1c370c34e610800000000000000
+      internalID: 1649509365295556602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_7
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 0
+        width: 393
+        height: 1246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cced541689d5430800000000000000
+      internalID: 3773339606357822618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_8
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 13
+        width: 346
+        height: 1241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fcd956838a28340800000000000000
+      internalID: 4864635507690033036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_9
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1235
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01833ba23da8f5ba0800000000000000
+      internalID: -6098002730877241328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_10
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1193
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e31d1c8cb7849a0800000000000000
+      internalID: -6248608380801171953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_11
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1171
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a35a28c249fd8d0800000000000000
+      internalID: -2819371922819302892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_12
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1191
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e0ac90a1e09aab0800000000000000
+      internalID: -4996446806594679165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_13
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1203
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbf785b45c333530800000000000000
+      internalID: 3833474042342931409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_14
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 1164
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37c4d8ff8a67f2d0800000000000000
+      internalID: -3245007839909591237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_15
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1184
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51932c7d25249c340800000000000000
+      internalID: 4884508194434595093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_16
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1150
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c91a121e794a780800000000000000
+      internalID: -8672639989221057408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1093
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05fda80d1ff92d30800000000000000
+      internalID: 4407334210523493643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_18
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1073
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5e34b509743a230800000000000000
+      internalID: 3648838808432272846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1044
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e0579a2b9ca3ef0800000000000000
+      internalID: -127567870242255276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_20
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 999
+        width: 20
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa490d5cf24ad3a0800000000000000
+      internalID: -6639921048944293212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1030
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f916efcc6299220800000000000000
+      internalID: 2493066530609274682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 313
+        width: 299
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541ffcde774abcb90800000000000000
+      internalID: -7220496742560566971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_23
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 922
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c012c81008d08c1d0800000000000000
+      internalID: -3330397081007546100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_24
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 821
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e9ae5fa8a759440800000000000000
+      internalID: 4941990903358856802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 712
+        width: 6
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e29a7623d5a1a5b0800000000000000
+      internalID: -5358819755291929885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_26
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 744
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce47c2efed7765bb0800000000000000
+      internalID: -4947635340989139732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_27
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 726
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4ef5a6a41b605e0800000000000000
+      internalID: -1943671255993424731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_28
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 732
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8570560a0845121b0800000000000000
+      internalID: -5683168343341332648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_29
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 716
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d965790926a1e3ac0800000000000000
+      internalID: -3873629618857093475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_30
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 734
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d9269f3caddb140800000000000000
+      internalID: 4737182918301097221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_31
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 706
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b83a9f87e9b72760800000000000000
+      internalID: 7433114114196125873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_32
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 682
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8901df84f5305e850800000000000000
+      internalID: 6405529752785719448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 658
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba81106c1f5f36d0800000000000000
+      internalID: -3008581450584716616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_34
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 644
+        width: 50
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadb074bd7011dd00800000000000000
+      internalID: 995595124709834154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_35
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 356
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce3ce13efe505840800000000000000
+      internalID: 5210769214719934159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_36
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 612
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d48c024d7b067b0800000000000000
+      internalID: -5232980645293568691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_37
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 618
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be898e14d5a6438f0800000000000000
+      internalID: -561707104744204053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_38
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 590
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1809da7483e509e0800000000000000
+      internalID: -1655667129852557282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_39
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 592
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345ca180c63a96350800000000000000
+      internalID: 6010514862090405187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_40
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 592
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974eb001a295ffa00800000000000000
+      internalID: 792450096633209977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_41
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 602
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188c526d819125090800000000000000
+      internalID: -8047341989694945151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_42
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 583
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba7642654d3aa5e0800000000000000
+      internalID: -1897636924772418894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_43
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 560
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f5c254be8494ae0800000000000000
+      internalID: -1564639220219486398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_44
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 540
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae489364fb3fbb5b0800000000000000
+      internalID: -5351415729357224726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_45
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 533
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41f24a83d0237eb0800000000000000
+      internalID: -4723395491251687092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_46
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 535
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4c6baa150bf17e0800000000000000
+      internalID: -1792520261867223884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_47
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 513
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a89e7d8ee8c0c8f0800000000000000
+      internalID: -522196629873321822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_48
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 519
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4529607c6ed75f050800000000000000
+      internalID: 5833707322463392340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_49
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 488
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f153b92eb2284ab0800000000000000
+      internalID: -5023727184193039885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 403
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b571969d581334e0800000000000000
+      internalID: -2003230619012598351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_51
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 401
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218cb9a7c748e3f90800000000000000
+      internalID: -6971989502955108334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_52
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 389
+        width: 48
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11998f142edb67a90800000000000000
+      internalID: -7316451765149722351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_53
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 373
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8b0a3b4205ee870800000000000000
+      internalID: 8713990447571187875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 299
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d96529225233d820800000000000000
+      internalID: 2941750310062090713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_55
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 220
+        width: 34
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9786ff825a61bdc40800000000000000
+      internalID: 5538045065395398777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_56
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 173
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef68fd7f5596c660800000000000000
+      internalID: 7405770874625224673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_57
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 178
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0cb78f7e5ea1850800000000000000
+      internalID: 6348639409201201396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_58
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 160
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae19b8ceb6bf5700800000000000000
+      internalID: 531344211580624558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_59
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 164
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344aef6cc3ffca8d0800000000000000
+      internalID: -2833609429021187005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_60
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 111
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df12dd47801595f0800000000000000
+      internalID: -750675589575073839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_61
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 80
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f687a7059e37ea380800000000000000
+      internalID: -8958095162878560145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_62
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 59
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eeb877f837056ef0800000000000000
+      internalID: -115678274176631072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bow_directional_63
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 0
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6373a464b3a9030800000000000000
+      internalID: 3502176833312863923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bow_directional_0: -4662673794875693742
+      bow_directional_1: 5605872589062631331
+      bow_directional_10: -6248608380801171953
+      bow_directional_11: -2819371922819302892
+      bow_directional_12: -4996446806594679165
+      bow_directional_13: 3833474042342931409
+      bow_directional_14: -3245007839909591237
+      bow_directional_15: 4884508194434595093
+      bow_directional_16: -8672639989221057408
+      bow_directional_17: 4407334210523493643
+      bow_directional_18: 3648838808432272846
+      bow_directional_19: -127567870242255276
+      bow_directional_2: 743785285610645253
+      bow_directional_20: -6639921048944293212
+      bow_directional_21: 2493066530609274682
+      bow_directional_22: -7220496742560566971
+      bow_directional_23: -3330397081007546100
+      bow_directional_24: 4941990903358856802
+      bow_directional_25: -5358819755291929885
+      bow_directional_26: -4947635340989139732
+      bow_directional_27: -1943671255993424731
+      bow_directional_28: -5683168343341332648
+      bow_directional_29: -3873629618857093475
+      bow_directional_3: -3793936069201286025
+      bow_directional_30: 4737182918301097221
+      bow_directional_31: 7433114114196125873
+      bow_directional_32: 6405529752785719448
+      bow_directional_33: -3008581450584716616
+      bow_directional_34: 995595124709834154
+      bow_directional_35: 5210769214719934159
+      bow_directional_36: -5232980645293568691
+      bow_directional_37: -561707104744204053
+      bow_directional_38: -1655667129852557282
+      bow_directional_39: 6010514862090405187
+      bow_directional_4: -7913362617330676134
+      bow_directional_40: 792450096633209977
+      bow_directional_41: -8047341989694945151
+      bow_directional_42: -1897636924772418894
+      bow_directional_43: -1564639220219486398
+      bow_directional_44: -5351415729357224726
+      bow_directional_45: -4723395491251687092
+      bow_directional_46: -1792520261867223884
+      bow_directional_47: -522196629873321822
+      bow_directional_48: 5833707322463392340
+      bow_directional_49: -5023727184193039885
+      bow_directional_5: -3750948732106263996
+      bow_directional_50: -2003230619012598351
+      bow_directional_51: -6971989502955108334
+      bow_directional_52: -7316451765149722351
+      bow_directional_53: 8713990447571187875
+      bow_directional_54: 2941750310062090713
+      bow_directional_55: 5538045065395398777
+      bow_directional_56: 7405770874625224673
+      bow_directional_57: 6348639409201201396
+      bow_directional_58: 531344211580624558
+      bow_directional_59: -2833609429021187005
+      bow_directional_6: 1649509365295556602
+      bow_directional_60: -750675589575073839
+      bow_directional_61: -8958095162878560145
+      bow_directional_62: -115678274176631072
+      bow_directional_63: 3502176833312863923
+      bow_directional_7: 3773339606357822618
+      bow_directional_8: 4864635507690033036
+      bow_directional_9: -6098002730877241328
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
