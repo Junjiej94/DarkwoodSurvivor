@@ -99,6 +99,8 @@ public partial class ForestGame : MonoBehaviour
         ringSprite = MakeSprite(true);
         LoadCaveArt();
         LoadPlayerAnimation();
+        LoadEnemyAttackAnimations();
+        LoadEnemyWalkAnimations();
         ReadLoot();
         Restart();
     }
@@ -156,6 +158,7 @@ public partial class ForestGame : MonoBehaviour
         playerActionEnd = 0;
         paused = dead = won = false;
         choosing = true;
+        ResetNarrative();
         developerStatus = "";
         ResetStages();
         BuildRoom();
@@ -163,6 +166,11 @@ public partial class ForestGame : MonoBehaviour
 
     void Update()
     {
+        if (NarrativeActive)
+        {
+            TickNarrative();
+            return;
+        }
         if (HandleDeveloperInput()) return;
         if (dead || won)
         {

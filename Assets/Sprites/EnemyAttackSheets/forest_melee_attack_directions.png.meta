@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 32d1a11269d144df0a71cbf9c6a1de9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5247152068945317658
+    second: forest_melee_attack_directions_0
+  - first:
+      213: -6088047883801060967
+    second: forest_melee_attack_directions_1
+  - first:
+      213: 1111502068499443697
+    second: forest_melee_attack_directions_2
+  - first:
+      213: 7667586687138167107
+    second: forest_melee_attack_directions_3
+  - first:
+      213: 4614894411028687761
+    second: forest_melee_attack_directions_4
+  - first:
+      213: -2614214514869850781
+    second: forest_melee_attack_directions_5
+  - first:
+      213: 1730549702457202631
+    second: forest_melee_attack_directions_6
+  - first:
+      213: -3259765388731167685
+    second: forest_melee_attack_directions_7
+  - first:
+      213: -8864750648277081187
+    second: forest_melee_attack_directions_8
+  - first:
+      213: -940301697145213320
+    second: forest_melee_attack_directions_9
+  - first:
+      213: 3753717400921597539
+    second: forest_melee_attack_directions_10
+  - first:
+      213: -5241189328267164025
+    second: forest_melee_attack_directions_11
+  - first:
+      213: -4581412306439508067
+    second: forest_melee_attack_directions_12
+  - first:
+      213: -8867549993141287756
+    second: forest_melee_attack_directions_13
+  - first:
+      213: 684348296383564024
+    second: forest_melee_attack_directions_14
+  - first:
+      213: 8678016047940770153
+    second: forest_melee_attack_directions_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1448
+        height: 1086
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f01ff8101a1d840800000000000000
+      internalID: 5247152068945317658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 910
+        width: 5
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999187e94b8e28ba0800000000000000
+      internalID: -6088047883801060967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_2
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 884
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff65080e39dc6f00800000000000000
+      internalID: 1111502068499443697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_3
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 882
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3497263a77db86a60800000000000000
+      internalID: 7667586687138167107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 847
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bec4d14066b0040800000000000000
+      internalID: 4614894411028687761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_5
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 850
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d238adfb178bbd0800000000000000
+      internalID: -2614214514869850781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_6
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 623
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c79e1919c5240810800000000000000
+      internalID: 1730549702457202631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 607
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cc09166acf2c2d0800000000000000
+      internalID: -3259765388731167685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 406
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93e70bb0441af480800000000000000
+      internalID: -8864750648277081187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_9
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 422
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e66ff969063f2f0800000000000000
+      internalID: -940301697145213320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_10
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 364
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366622d8612e71430800000000000000
+      internalID: 3753717400921597539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 372
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7864110331e8347b0800000000000000
+      internalID: -5241189328267164025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 299
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fe119d7cd8b60c0800000000000000
+      internalID: -4581412306439508067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 277
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4cbc6734220f480800000000000000
+      internalID: -8867549993141287756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_14
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 244
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f80694562b4f7900800000000000000
+      internalID: 684348296383564024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_melee_attack_directions_15
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 242
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96916a41e918e6870800000000000000
+      internalID: 8678016047940770153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      forest_melee_attack_directions_0: 5247152068945317658
+      forest_melee_attack_directions_1: -6088047883801060967
+      forest_melee_attack_directions_10: 3753717400921597539
+      forest_melee_attack_directions_11: -5241189328267164025
+      forest_melee_attack_directions_12: -4581412306439508067
+      forest_melee_attack_directions_13: -8867549993141287756
+      forest_melee_attack_directions_14: 684348296383564024
+      forest_melee_attack_directions_15: 8678016047940770153
+      forest_melee_attack_directions_2: 1111502068499443697
+      forest_melee_attack_directions_3: 7667586687138167107
+      forest_melee_attack_directions_4: 4614894411028687761
+      forest_melee_attack_directions_5: -2614214514869850781
+      forest_melee_attack_directions_6: 1730549702457202631
+      forest_melee_attack_directions_7: -3259765388731167685
+      forest_melee_attack_directions_8: -8864750648277081187
+      forest_melee_attack_directions_9: -940301697145213320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

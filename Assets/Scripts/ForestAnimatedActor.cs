@@ -30,6 +30,18 @@ public class ForestAnimatedActor : MonoBehaviour
             animator.SetTrigger(action);
     }
 
+    // Set immediately before an attack so directional attack blend trees can use
+    // AimX/AimY (or the existing MoveX/MoveY parameters) even while stationary.
+    public void Face(Vector2 direction)
+    {
+        if (direction.sqrMagnitude < .0001f) return;
+        direction.Normalize();
+        Float("AimX", direction.x);
+        Float("AimY", direction.y);
+        Float("MoveX", direction.x);
+        Float("MoveY", direction.y);
+    }
+
     void Float(string name, float value)
     {
         if (animator && parameters.TryGetValue(name, out var type) && type == AnimatorControllerParameterType.Float)

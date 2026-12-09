@@ -3,6 +3,9 @@ using UnityEngine;
 public partial class ForestGame
 {
     static readonly Color PanelColor = new Color(.035f, .065f, .06f, .94f);
+    static readonly Color NarrativePanelColor = new Color(.025f, .04f, .055f, .97f);
+    static readonly Color NarrativeAccent = new Color(.96f, .74f, .32f);
+    GUIStyle narrativeTitleStyle, narrativeBodyStyle, narrativeHintStyle;
 
     void OnGUI()
     {
@@ -12,6 +15,11 @@ public partial class ForestGame
         if (scale <= 0) return;
         GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
         float width = Screen.width / scale, height = Screen.height / scale;
+        if (NarrativeActive)
+        {
+            DrawNarrative(width, height);
+            return;
+        }
         DrawEnemyHealthBars(width, height, scale);
         DrawStats(width);
         DrawHotbar(width, height);
@@ -55,7 +63,7 @@ public partial class ForestGame
         GUI.Label(new Rect(width - 190, 15, 100, 28), $"Gold  {gold}");
         if (GUI.Button(new Rect(width - 86, 15, 72, 27), paused ? "Resume" : "Pause") && !dead && !won)
             paused = !paused;
-        CenterLabel(new Rect(width / 2 - 80, 16, 160, 25), $"{RoomName} {room}/3 · Stage {stage}");
+        CenterLabel(new Rect(width / 2 - 80, 16, 160, 25), $"{RoomName} {room}/2 · Stage {stage}");
         CenterLabel(new Rect(width / 2 - 120, 42, 240, 25),
             $"Next stage in {Mathf.CeilToInt(Mathf.Max(0, stageRemaining))} s");
     }
@@ -188,10 +196,39 @@ public partial class ForestGame
             CenterLabel(new Rect(0, height / 2 + 95, width, 28), "Press 1, 2, or 3");
             return;
         }
-        CenterLabel(new Rect(0, height / 2 - 44, width, 28), dead ? "Run ended" : won ? "Forest cleared" : "Paused");
+        CenterLabel(new Rect(0, height / 2 - 44, width, 28), dead ? "Run ended" : won ? "Darkwood restored" : "Paused");
         CenterLabel(new Rect(0, height / 2 - 10, width, 25), dead || won ? "R  Start a new run" : "Esc  Resume");
         if (paused && GUI.Button(new Rect(width / 2 - 55, height / 2 + 26, 110, 28), "Resume"))
             paused = false;
+    }
+
+    void DrawNarrative(float width, float height)
+    {
+        Fill(new Rect(0, 0, width, height), new Color(.005f, .012f, .02f, .9f));
+        float panelWidth = Mathf.Min(720, width - 56), panelHeight = narrative == NarrativeState.StartMenu ? 300 : 250;
+        var panel = new Rect((width - panelWidth) / 2, (height - panelHeight) / 2, panelWidth, panelHeight);
+        Fill(new Rect(panel.x + 5, panel.y + 6, panel.width, panel.height), new Color(0, 0, 0, .42f));
+        Fill(panel, NarrativePanelColor);
+        Fill(new Rect(panel.x, panel.y, panel.width, 3), NarrativeAccent);
+        EnsureNarrativeStyles();
+        GUI.Label(new Rect(panel.x + 32, panel.y + 28, panel.width - 64, 42), NarrativeTitle, narrativeTitleStyle);
+        GUI.Label(new Rect(panel.x + 48, panel.y + 86, panel.width - 96, 108), NarrativeBody, narrativeBodyStyle);
+        if (narrative == NarrativeState.StartMenu)
+        {
+            if (GUI.Button(new Rect(panel.center.x - 88, panel.yMax - 60, 176, 34), "Start Journey")) StartJourney();
+        }
+        else GUI.Label(new Rect(panel.x + 24, panel.yMax - 42, panel.width - 48, 22), NarrativeHint, narrativeHintStyle);
+    }
+
+    void EnsureNarrativeStyles()
+    {
+        if (narrativeTitleStyle != null) return;
+        narrativeTitleStyle = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 30, fontStyle = FontStyle.Bold };
+        narrativeTitleStyle.normal.textColor = NarrativeAccent;
+        narrativeBodyStyle = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 18, wordWrap = true };
+        narrativeBodyStyle.normal.textColor = new Color(.93f, .94f, .91f);
+        narrativeHintStyle = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 13 };
+        narrativeHintStyle.normal.textColor = new Color(.64f, .72f, .72f);
     }
 
     static void Icon(Sprite sprite, Rect area)

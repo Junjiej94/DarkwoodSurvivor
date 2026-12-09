@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 7de7822fa02c8408a8b69f195c310d9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3826564183469701753
+    second: forest_boss_attack_directions_0
+  - first:
+      213: -3710201829986558676
+    second: forest_boss_attack_directions_1
+  - first:
+      213: -5809576925472136817
+    second: forest_boss_attack_directions_2
+  - first:
+      213: 1356250996789066170
+    second: forest_boss_attack_directions_3
+  - first:
+      213: -3997178935087572061
+    second: forest_boss_attack_directions_4
+  - first:
+      213: -9006291965810991043
+    second: forest_boss_attack_directions_5
+  - first:
+      213: 5147523342907642513
+    second: forest_boss_attack_directions_6
+  - first:
+      213: -6533420053951153803
+    second: forest_boss_attack_directions_7
+  - first:
+      213: -5403589659376631103
+    second: forest_boss_attack_directions_8
+  - first:
+      213: -6659074446769418720
+    second: forest_boss_attack_directions_9
+  - first:
+      213: -8786508827582695030
+    second: forest_boss_attack_directions_10
+  - first:
+      213: -7811644501304298609
+    second: forest_boss_attack_directions_11
+  - first:
+      213: -6380802354752585326
+    second: forest_boss_attack_directions_12
+  - first:
+      213: 6278520216649985637
+    second: forest_boss_attack_directions_13
+  - first:
+      213: 1025750660492421179
+    second: forest_boss_attack_directions_14
+  - first:
+      213: -3002739537200649089
+    second: forest_boss_attack_directions_15
+  - first:
+      213: 9114278680140886862
+    second: forest_boss_attack_directions_16
+  - first:
+      213: 7673341440271991968
+    second: forest_boss_attack_directions_17
+  - first:
+      213: -4029742443669001864
+    second: forest_boss_attack_directions_18
+  - first:
+      213: 4524165124124836712
+    second: forest_boss_attack_directions_19
+  - first:
+      213: -8871883558934131027
+    second: forest_boss_attack_directions_20
+  - first:
+      213: 1038009988642500392
+    second: forest_boss_attack_directions_21
+  - first:
+      213: -2301800020371372962
+    second: forest_boss_attack_directions_22
+  - first:
+      213: 6357398794881580556
+    second: forest_boss_attack_directions_23
+  - first:
+      213: 6762085995266216042
+    second: forest_boss_attack_directions_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 740
+        width: 314
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7854e0e262055eac0800000000000000
+      internalID: -3826564183469701753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 893
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d95a6d717b28cc0800000000000000
+      internalID: -3710201829986558676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 740
+        width: 381
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f816de5119c306fa0800000000000000
+      internalID: -5809576925472136817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_3
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 718
+        width: 369
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9b1e9881f52d210800000000000000
+      internalID: 1356250996789066170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_4
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 740
+        width: 345
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab5e6ebfea2788c0800000000000000
+      internalID: -3997178935087572061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_5
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 813
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30a16aac29330380800000000000000
+      internalID: -9006291965810991043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_6
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 795
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1929a07253daf6740800000000000000
+      internalID: 5147523342907642513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 339
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579f3d39311a455a0800000000000000
+      internalID: -6533420053951153803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_8
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 362
+        width: 411
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2c1e095d79205b0800000000000000
+      internalID: -5403589659376631103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_9
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 663
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e8d6b62173693a0800000000000000
+      internalID: -6659074446769418720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_10
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 654
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89791436cc001680800000000000000
+      internalID: -8786508827582695030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_11
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 358
+        width: 371
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83bf14c6b6779390800000000000000
+      internalID: -7811644501304298609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_12
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 370
+        width: 307
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2910ff6b016d277a0800000000000000
+      internalID: -6380802354752585326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_13
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 509
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ee78c3fd8c12750800000000000000
+      internalID: 6278520216649985637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 398
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38e5c28ac23c3e00800000000000000
+      internalID: 1025750660492421179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 363
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c6224dc402456d0800000000000000
+      internalID: -3002739537200649089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_16
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 274
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43b6b98b2c6c7e70800000000000000
+      internalID: 9114278680140886862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_17
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 0
+        width: 359
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a442b3826f2d7a60800000000000000
+      internalID: 7673341440271991968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_18
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 291
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8796bc4199a7318c0800000000000000
+      internalID: -4029742443669001864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_19
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 349
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8630ca8d53019ce30800000000000000
+      internalID: 4524165124124836712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_20
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 0
+        width: 343
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae4a1d88ecb0e480800000000000000
+      internalID: -8871883558934131027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_21
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 212
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fe756c590c76e00800000000000000
+      internalID: 1038009988642500392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_22
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 115
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5407c1b31d5e00e0800000000000000
+      internalID: -2301800020371372962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_23
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 54
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0eb96065840a3850800000000000000
+      internalID: 6357398794881580556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_boss_attack_directions_24
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 56
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a609c78b261c7dd50800000000000000
+      internalID: 6762085995266216042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      forest_boss_attack_directions_0: -3826564183469701753
+      forest_boss_attack_directions_1: -3710201829986558676
+      forest_boss_attack_directions_10: -8786508827582695030
+      forest_boss_attack_directions_11: -7811644501304298609
+      forest_boss_attack_directions_12: -6380802354752585326
+      forest_boss_attack_directions_13: 6278520216649985637
+      forest_boss_attack_directions_14: 1025750660492421179
+      forest_boss_attack_directions_15: -3002739537200649089
+      forest_boss_attack_directions_16: 9114278680140886862
+      forest_boss_attack_directions_17: 7673341440271991968
+      forest_boss_attack_directions_18: -4029742443669001864
+      forest_boss_attack_directions_19: 4524165124124836712
+      forest_boss_attack_directions_2: -5809576925472136817
+      forest_boss_attack_directions_20: -8871883558934131027
+      forest_boss_attack_directions_21: 1038009988642500392
+      forest_boss_attack_directions_22: -2301800020371372962
+      forest_boss_attack_directions_23: 6357398794881580556
+      forest_boss_attack_directions_24: 6762085995266216042
+      forest_boss_attack_directions_3: 1356250996789066170
+      forest_boss_attack_directions_4: -3997178935087572061
+      forest_boss_attack_directions_5: -9006291965810991043
+      forest_boss_attack_directions_6: 5147523342907642513
+      forest_boss_attack_directions_7: -6533420053951153803
+      forest_boss_attack_directions_8: -5403589659376631103
+      forest_boss_attack_directions_9: -6659074446769418720
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

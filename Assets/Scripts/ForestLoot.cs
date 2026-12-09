@@ -164,7 +164,7 @@ public partial class ForestGame
         {
             if (portal && Vector2.Distance(position, Point(bossTile)) <= 1.4f)
             {
-                if (room == 3) won = true;
+                if (room == 2) won = true;
                 else { room++; BuildRoom(); }
                 return;
             }

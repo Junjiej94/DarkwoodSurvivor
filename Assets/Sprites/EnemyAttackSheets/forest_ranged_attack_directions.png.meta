@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: da0ed7586b94249bf861742d19f27346
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -790296753078819989
+    second: forest_ranged_attack_directions_0
+  - first:
+      213: 2401660447591889083
+    second: forest_ranged_attack_directions_1
+  - first:
+      213: -6559900660499355931
+    second: forest_ranged_attack_directions_2
+  - first:
+      213: -6348750148152548641
+    second: forest_ranged_attack_directions_3
+  - first:
+      213: 370710772735862281
+    second: forest_ranged_attack_directions_4
+  - first:
+      213: -7116503345434832854
+    second: forest_ranged_attack_directions_5
+  - first:
+      213: -2486218947376507364
+    second: forest_ranged_attack_directions_6
+  - first:
+      213: -6098743350021201030
+    second: forest_ranged_attack_directions_7
+  - first:
+      213: 2457603477339654752
+    second: forest_ranged_attack_directions_8
+  - first:
+      213: 5259289512123790623
+    second: forest_ranged_attack_directions_9
+  - first:
+      213: -4975950782070417550
+    second: forest_ranged_attack_directions_10
+  - first:
+      213: -5792806988919873254
+    second: forest_ranged_attack_directions_11
+  - first:
+      213: 3042521351423788064
+    second: forest_ranged_attack_directions_12
+  - first:
+      213: 8564487605826938184
+    second: forest_ranged_attack_directions_13
+  - first:
+      213: 5885092671166590890
+    second: forest_ranged_attack_directions_14
+  - first:
+      213: -797474251459953459
+    second: forest_ranged_attack_directions_15
+  - first:
+      213: -4040585824001117735
+    second: forest_ranged_attack_directions_16
+  - first:
+      213: -1878011397595776582
+    second: forest_ranged_attack_directions_17
+  - first:
+      213: 7094595912675791858
+    second: forest_ranged_attack_directions_18
+  - first:
+      213: 2586068207699019151
+    second: forest_ranged_attack_directions_19
+  - first:
+      213: 4217518504985446501
+    second: forest_ranged_attack_directions_20
+  - first:
+      213: 5969587955787914997
+    second: forest_ranged_attack_directions_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 733
+        height: 1086
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63a79d4a4d4805f0800000000000000
+      internalID: -790296753078819989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_1
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1079
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8f1d9d379645120800000000000000
+      internalID: 2401660447591889083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_2
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 0
+        width: 752
+        height: 1081
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6e519ea1d86f4a0800000000000000
+      internalID: -6559900660499355931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_3
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1071
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2a8ab9065b4e7a0800000000000000
+      internalID: -6348750148152548641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_4
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1074
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906e453db77052500800000000000000
+      internalID: 370710772735862281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_5
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1077
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a205a7489e91d3d90800000000000000
+      internalID: -7116503345434832854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_6
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1074
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1617c73a0d2f7dd0800000000000000
+      internalID: -2486218947376507364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_7
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1071
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73e5b55c39ec5ba0800000000000000
+      internalID: -6098743350021201030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_8
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 706
+        width: 249
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a489977592b1220800000000000000
+      internalID: 2457603477339654752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_9
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 964
+        width: 81
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15731542ffbcf840800000000000000
+      internalID: 5259289512123790623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_10
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 980
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2779dde902fd1fab0800000000000000
+      internalID: -4975950782070417550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_11
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 750
+        width: 89
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11e7053cb0db9fa0800000000000000
+      internalID: -5792806988919873254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_12
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 633
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02408259c05393a20800000000000000
+      internalID: 3042521351423788064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845ec84d91c2bd670800000000000000
+      internalID: 8564487605826938184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_14
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 338
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafa3279a9c0ca150800000000000000
+      internalID: 5885092671166590890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_15
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 305
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc753cb46dcee4f0800000000000000
+      internalID: -797474251459953459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 163
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d13febd994fce7c0800000000000000
+      internalID: -4040585824001117735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 166
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab93b228596ffe5e0800000000000000
+      internalID: -1878011397595776582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_18
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 168
+        width: 65
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f39affc461157260800000000000000
+      internalID: 7094595912675791858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 54
+        width: 49
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85c4d4555f83e320800000000000000
+      internalID: 2586068207699019151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_20
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 13
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5684b432cb2a78a30800000000000000
+      internalID: 4217518504985446501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_ranged_attack_directions_21
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 5
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe50381e9c38d250800000000000000
+      internalID: 5969587955787914997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      forest_ranged_attack_directions_0: -790296753078819989
+      forest_ranged_attack_directions_1: 2401660447591889083
+      forest_ranged_attack_directions_10: -4975950782070417550
+      forest_ranged_attack_directions_11: -5792806988919873254
+      forest_ranged_attack_directions_12: 3042521351423788064
+      forest_ranged_attack_directions_13: 8564487605826938184
+      forest_ranged_attack_directions_14: 5885092671166590890
+      forest_ranged_attack_directions_15: -797474251459953459
+      forest_ranged_attack_directions_16: -4040585824001117735
+      forest_ranged_attack_directions_17: -1878011397595776582
+      forest_ranged_attack_directions_18: 7094595912675791858
+      forest_ranged_attack_directions_19: 2586068207699019151
+      forest_ranged_attack_directions_2: -6559900660499355931
+      forest_ranged_attack_directions_20: 4217518504985446501
+      forest_ranged_attack_directions_21: 5969587955787914997
+      forest_ranged_attack_directions_3: -6348750148152548641
+      forest_ranged_attack_directions_4: 370710772735862281
+      forest_ranged_attack_directions_5: -7116503345434832854
+      forest_ranged_attack_directions_6: -2486218947376507364
+      forest_ranged_attack_directions_7: -6098743350021201030
+      forest_ranged_attack_directions_8: 2457603477339654752
+      forest_ranged_attack_directions_9: 5259289512123790623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
