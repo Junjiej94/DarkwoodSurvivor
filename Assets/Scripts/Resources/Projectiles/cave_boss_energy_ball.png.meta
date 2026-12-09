@@ -1,0 +1,1874 @@
+fileFormatVersion: 2
+guid: 97bf59aea24cc4dc5b580c652ba3f53b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5734612203054381686
+    second: cave_boss_energy_ball_0
+  - first:
+      213: 370001050101282562
+    second: cave_boss_energy_ball_1
+  - first:
+      213: 7945980176301311082
+    second: cave_boss_energy_ball_2
+  - first:
+      213: -7986923302044924979
+    second: cave_boss_energy_ball_3
+  - first:
+      213: -3923967266919512894
+    second: cave_boss_energy_ball_4
+  - first:
+      213: -8292562425059354751
+    second: cave_boss_energy_ball_5
+  - first:
+      213: -5462262973607063684
+    second: cave_boss_energy_ball_6
+  - first:
+      213: 2089263073557160961
+    second: cave_boss_energy_ball_7
+  - first:
+      213: -8835634381668585608
+    second: cave_boss_energy_ball_8
+  - first:
+      213: 8749785188558292654
+    second: cave_boss_energy_ball_9
+  - first:
+      213: 5788361294202249130
+    second: cave_boss_energy_ball_10
+  - first:
+      213: -8561246465367969179
+    second: cave_boss_energy_ball_11
+  - first:
+      213: -7836642373759290757
+    second: cave_boss_energy_ball_12
+  - first:
+      213: 2697736576789644594
+    second: cave_boss_energy_ball_13
+  - first:
+      213: -8443875622568520635
+    second: cave_boss_energy_ball_14
+  - first:
+      213: 4151416921103814333
+    second: cave_boss_energy_ball_15
+  - first:
+      213: 3429531839152218142
+    second: cave_boss_energy_ball_16
+  - first:
+      213: 7604519550563182192
+    second: cave_boss_energy_ball_17
+  - first:
+      213: -4132264808254115185
+    second: cave_boss_energy_ball_18
+  - first:
+      213: 4469962229277947508
+    second: cave_boss_energy_ball_19
+  - first:
+      213: 5329065436113614323
+    second: cave_boss_energy_ball_20
+  - first:
+      213: 2547626351601352195
+    second: cave_boss_energy_ball_21
+  - first:
+      213: -925674013321034122
+    second: cave_boss_energy_ball_22
+  - first:
+      213: 6755299359784451106
+    second: cave_boss_energy_ball_23
+  - first:
+      213: 5866023989521571448
+    second: cave_boss_energy_ball_24
+  - first:
+      213: -8147087039430424491
+    second: cave_boss_energy_ball_25
+  - first:
+      213: -1346594003143353383
+    second: cave_boss_energy_ball_26
+  - first:
+      213: -8673771580535584433
+    second: cave_boss_energy_ball_27
+  - first:
+      213: -1927144274046871613
+    second: cave_boss_energy_ball_28
+  - first:
+      213: 8226226085768701474
+    second: cave_boss_energy_ball_29
+  - first:
+      213: 2700073707888583875
+    second: cave_boss_energy_ball_30
+  - first:
+      213: -2580255492833743991
+    second: cave_boss_energy_ball_31
+  - first:
+      213: 79527560077705740
+    second: cave_boss_energy_ball_32
+  - first:
+      213: 2512139587107299621
+    second: cave_boss_energy_ball_33
+  - first:
+      213: -6229762980973668897
+    second: cave_boss_energy_ball_34
+  - first:
+      213: -967992584894136622
+    second: cave_boss_energy_ball_35
+  - first:
+      213: 9042400690786500348
+    second: cave_boss_energy_ball_36
+  - first:
+      213: 7904080803814896016
+    second: cave_boss_energy_ball_37
+  - first:
+      213: -5795815553826460331
+    second: cave_boss_energy_ball_38
+  - first:
+      213: -3368243181354528595
+    second: cave_boss_energy_ball_39
+  - first:
+      213: 2183198356343252678
+    second: cave_boss_energy_ball_40
+  - first:
+      213: -8364858723439188764
+    second: cave_boss_energy_ball_41
+  - first:
+      213: 9153502182174214911
+    second: cave_boss_energy_ball_42
+  - first:
+      213: -1188395240619447425
+    second: cave_boss_energy_ball_43
+  - first:
+      213: 255138627536847666
+    second: cave_boss_energy_ball_44
+  - first:
+      213: -4814767080049897891
+    second: cave_boss_energy_ball_45
+  - first:
+      213: -2871125266511670521
+    second: cave_boss_energy_ball_46
+  - first:
+      213: 7924962019900982598
+    second: cave_boss_energy_ball_47
+  - first:
+      213: -1382927660023718170
+    second: cave_boss_energy_ball_48
+  - first:
+      213: 607293452693195633
+    second: cave_boss_energy_ball_49
+  - first:
+      213: -9161562341385206022
+    second: cave_boss_energy_ball_50
+  - first:
+      213: 2161341032434156251
+    second: cave_boss_energy_ball_51
+  - first:
+      213: -2395647281961630282
+    second: cave_boss_energy_ball_52
+  - first:
+      213: -6913242234243722092
+    second: cave_boss_energy_ball_53
+  - first:
+      213: 3946018139408761348
+    second: cave_boss_energy_ball_54
+  - first:
+      213: 7225506704199588821
+    second: cave_boss_energy_ball_55
+  - first:
+      213: 156127611195238589
+    second: cave_boss_energy_ball_56
+  - first:
+      213: 4681757915331507796
+    second: cave_boss_energy_ball_57
+  - first:
+      213: 8997927372410341994
+    second: cave_boss_energy_ball_58
+  - first:
+      213: 6382357642597139785
+    second: cave_boss_energy_ball_59
+  - first:
+      213: -9020280012311051356
+    second: cave_boss_energy_ball_60
+  - first:
+      213: 5649041643137698593
+    second: cave_boss_energy_ball_61
+  - first:
+      213: 1431148074088649288
+    second: cave_boss_energy_ball_62
+  - first:
+      213: 1509390050288665579
+    second: cave_boss_energy_ball_63
+  - first:
+      213: -868394902586114220
+    second: cave_boss_energy_ball_64
+  - first:
+      213: 5276927931095105007
+    second: cave_boss_energy_ball_65
+  - first:
+      213: 5762383983360609872
+    second: cave_boss_energy_ball_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_0
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 25
+        width: 1141
+        height: 961
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a3da75a6f659f40800000000000000
+      internalID: 5734612203054381686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_1
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 903
+        width: 127
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207fec5aef1822500800000000000000
+      internalID: 370001050101282562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 959
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a644cb8eedac54e60800000000000000
+      internalID: 7945980176301311082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_3
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 962
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc38255c29fb82190800000000000000
+      internalID: -7986923302044924979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_4
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 975
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c480019f844b89c0800000000000000
+      internalID: -3923967266919512894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_5
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 949
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187d5980966eaec80800000000000000
+      internalID: -8292562425059354751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_6
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 948
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fc16c04c42234b0800000000000000
+      internalID: -5462262973607063684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_7
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 951
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10427bd22bd8efc10800000000000000
+      internalID: 2089263073557160961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_8
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 929
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f6a63d755816580800000000000000
+      internalID: -8835634381668585608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_9
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 919
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6cdf8454b7d6970800000000000000
+      internalID: 8749785188558292654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_10
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 902
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf9b84dde3645050800000000000000
+      internalID: 5788361294202249130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_11
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 903
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5627c2df2b7503980800000000000000
+      internalID: -8561246465367969179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_12
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 910
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72bd480847ae3390800000000000000
+      internalID: -7836642373759290757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_13
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 808
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23500259f19407520800000000000000
+      internalID: 2697736576789644594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_14
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 831
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544193ddbd351da80800000000000000
+      internalID: -8443875622568520635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 339
+        height: 516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe40f0d1bbcc9930800000000000000
+      internalID: 4151416921103814333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_16
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 479
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e106f8a8905289f20800000000000000
+      internalID: 3429531839152218142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_17
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 353
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076e4d2ad3ea88960800000000000000
+      internalID: 7604519550563182192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_18
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 285
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f827a22fc0f37a6c0800000000000000
+      internalID: -4132264808254115185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_19
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 321
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4767683f6fe780e30800000000000000
+      internalID: 4469962229277947508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_20
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 533
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f53d5097c4a4f940800000000000000
+      internalID: 5329065436113614323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_21
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 279
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e7f9b3bacfa5320800000000000000
+      internalID: 2547626351601352195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_22
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 425
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676803aa3685723f0800000000000000
+      internalID: -925674013321034122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_23
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 383
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c30630af4afbd50800000000000000
+      internalID: 6755299359784451106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_24
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 679
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e5a5b2dbd486150800000000000000
+      internalID: 5866023989521571448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_25
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 239
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5588f84b08bbfee80800000000000000
+      internalID: -8147087039430424491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_26
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 341
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db18f183efef4de0800000000000000
+      internalID: -1346594003143353383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_27
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 487
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f494c4ff3b290a780800000000000000
+      internalID: -8673771580535584433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_28
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 399
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c712824e786145e0800000000000000
+      internalID: -1927144274046871613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_29
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 501
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226ab446a0d692270800000000000000
+      internalID: 8226226085768701474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_30
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 506
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c422125bb6987520800000000000000
+      internalID: 2700073707888583875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_31
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 448
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98be4efcc47113cd0800000000000000
+      internalID: -2580255492833743991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_32
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 486
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02094005e98a1100800000000000000
+      internalID: 79527560077705740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_33
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 535
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5212ab305a9ecd220800000000000000
+      internalID: 2512139587107299621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_34
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 185
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd59f24539f6b89a0800000000000000
+      internalID: -6229762980973668897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_35
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 181
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de3c286fdff092f0800000000000000
+      internalID: -967992584894136622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_36
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 197
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe7313058f0d7d70800000000000000
+      internalID: 9042400690786500348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_37
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 183
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091fe5b0d9fe0bd60800000000000000
+      internalID: 7904080803814896016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_38
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 144
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d6d7a1670219fa0800000000000000
+      internalID: -5795815553826460331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_39
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 155
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da05b3a1ca89141d0800000000000000
+      internalID: -3368243181354528595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_40
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 165
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c66e0886574c4e10800000000000000
+      internalID: 2183198356343252678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_41
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 163
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e464195f4d0aeb80800000000000000
+      internalID: -8364858723439188764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_42
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 177
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffac143ccb5c70f70800000000000000
+      internalID: 9153502182174214911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_43
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 119
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bec1633d8f18fe0800000000000000
+      internalID: -1188395240619447425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_44
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 159
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23380deda3f6a8300800000000000000
+      internalID: 255138627536847666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_45
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 151
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e8165b9d28e2db0800000000000000
+      internalID: -4814767080049897891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_46
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 157
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7035cef28c6b728d0800000000000000
+      internalID: -2871125266511670521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_47
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 165
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64509a608fe1bfd60800000000000000
+      internalID: 7924962019900982598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_48
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 135
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee593ace9adecce0800000000000000
+      internalID: -1382927660023718170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_49
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 93
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bc23a7d2a8d6800800000000000000
+      internalID: 607293452693195633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_50
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 131
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6832e27979bd080800000000000000
+      internalID: -9161562341385206022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_51
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 112
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2c6bcb730aefd10800000000000000
+      internalID: 2161341032434156251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_52
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 97
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b50c8f5d73f0ced0800000000000000
+      internalID: -2395647281961630282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_53
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 83
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494dcadd0da3f00a0800000000000000
+      internalID: -6913242234243722092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_54
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 81
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40205b4479213c630800000000000000
+      internalID: 3946018139408761348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_55
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 67
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db150aa018264460800000000000000
+      internalID: 7225506704199588821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_56
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 87
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db82ce43c3daa2200800000000000000
+      internalID: 156127611195238589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_57
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 0
+        width: 117
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45635bbd402f8f040800000000000000
+      internalID: 4681757915331507796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_58
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 95
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a484ba54f0fdc70800000000000000
+      internalID: 8997927372410341994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_59
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 96
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9458084f570b29850800000000000000
+      internalID: 6382357642597139785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_60
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 95
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3c4abce1781d280800000000000000
+      internalID: -9020280012311051356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_61
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 71
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b8c9cc17d656e40800000000000000
+      internalID: 5649041643137698593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_62
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 49
+        width: 41
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842d90147957cd310800000000000000
+      internalID: 1431148074088649288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_63
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 47
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be307fee04e62f410800000000000000
+      internalID: 1509390050288665579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_64
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 74
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f3892ef67d2f3f0800000000000000
+      internalID: -868394902586114220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_65
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 77
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedb246bef96b3940800000000000000
+      internalID: 5276927931095105007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_boss_energy_ball_66
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 31
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e0c93d3b918ff40800000000000000
+      internalID: 5762383983360609872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cave_boss_energy_ball_0: 5734612203054381686
+      cave_boss_energy_ball_1: 370001050101282562
+      cave_boss_energy_ball_10: 5788361294202249130
+      cave_boss_energy_ball_11: -8561246465367969179
+      cave_boss_energy_ball_12: -7836642373759290757
+      cave_boss_energy_ball_13: 2697736576789644594
+      cave_boss_energy_ball_14: -8443875622568520635
+      cave_boss_energy_ball_15: 4151416921103814333
+      cave_boss_energy_ball_16: 3429531839152218142
+      cave_boss_energy_ball_17: 7604519550563182192
+      cave_boss_energy_ball_18: -4132264808254115185
+      cave_boss_energy_ball_19: 4469962229277947508
+      cave_boss_energy_ball_2: 7945980176301311082
+      cave_boss_energy_ball_20: 5329065436113614323
+      cave_boss_energy_ball_21: 2547626351601352195
+      cave_boss_energy_ball_22: -925674013321034122
+      cave_boss_energy_ball_23: 6755299359784451106
+      cave_boss_energy_ball_24: 5866023989521571448
+      cave_boss_energy_ball_25: -8147087039430424491
+      cave_boss_energy_ball_26: -1346594003143353383
+      cave_boss_energy_ball_27: -8673771580535584433
+      cave_boss_energy_ball_28: -1927144274046871613
+      cave_boss_energy_ball_29: 8226226085768701474
+      cave_boss_energy_ball_3: -7986923302044924979
+      cave_boss_energy_ball_30: 2700073707888583875
+      cave_boss_energy_ball_31: -2580255492833743991
+      cave_boss_energy_ball_32: 79527560077705740
+      cave_boss_energy_ball_33: 2512139587107299621
+      cave_boss_energy_ball_34: -6229762980973668897
+      cave_boss_energy_ball_35: -967992584894136622
+      cave_boss_energy_ball_36: 9042400690786500348
+      cave_boss_energy_ball_37: 7904080803814896016
+      cave_boss_energy_ball_38: -5795815553826460331
+      cave_boss_energy_ball_39: -3368243181354528595
+      cave_boss_energy_ball_4: -3923967266919512894
+      cave_boss_energy_ball_40: 2183198356343252678
+      cave_boss_energy_ball_41: -8364858723439188764
+      cave_boss_energy_ball_42: 9153502182174214911
+      cave_boss_energy_ball_43: -1188395240619447425
+      cave_boss_energy_ball_44: 255138627536847666
+      cave_boss_energy_ball_45: -4814767080049897891
+      cave_boss_energy_ball_46: -2871125266511670521
+      cave_boss_energy_ball_47: 7924962019900982598
+      cave_boss_energy_ball_48: -1382927660023718170
+      cave_boss_energy_ball_49: 607293452693195633
+      cave_boss_energy_ball_5: -8292562425059354751
+      cave_boss_energy_ball_50: -9161562341385206022
+      cave_boss_energy_ball_51: 2161341032434156251
+      cave_boss_energy_ball_52: -2395647281961630282
+      cave_boss_energy_ball_53: -6913242234243722092
+      cave_boss_energy_ball_54: 3946018139408761348
+      cave_boss_energy_ball_55: 7225506704199588821
+      cave_boss_energy_ball_56: 156127611195238589
+      cave_boss_energy_ball_57: 4681757915331507796
+      cave_boss_energy_ball_58: 8997927372410341994
+      cave_boss_energy_ball_59: 6382357642597139785
+      cave_boss_energy_ball_6: -5462262973607063684
+      cave_boss_energy_ball_60: -9020280012311051356
+      cave_boss_energy_ball_61: 5649041643137698593
+      cave_boss_energy_ball_62: 1431148074088649288
+      cave_boss_energy_ball_63: 1509390050288665579
+      cave_boss_energy_ball_64: -868394902586114220
+      cave_boss_energy_ball_65: 5276927931095105007
+      cave_boss_energy_ball_66: 5762383983360609872
+      cave_boss_energy_ball_7: 2089263073557160961
+      cave_boss_energy_ball_8: -8835634381668585608
+      cave_boss_energy_ball_9: 8749785188558292654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

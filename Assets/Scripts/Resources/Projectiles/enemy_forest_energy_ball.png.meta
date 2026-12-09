@@ -1,0 +1,678 @@
+fileFormatVersion: 2
+guid: 3beb27df81ec64418adaa8d651e26991
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -730801104642000306
+    second: enemy_forest_energy_ball_0
+  - first:
+      213: -3072190378189780907
+    second: enemy_forest_energy_ball_1
+  - first:
+      213: -1337973294635822115
+    second: enemy_forest_energy_ball_2
+  - first:
+      213: 8421934234890704880
+    second: enemy_forest_energy_ball_3
+  - first:
+      213: -4157339525184983022
+    second: enemy_forest_energy_ball_4
+  - first:
+      213: 8389256747847435772
+    second: enemy_forest_energy_ball_5
+  - first:
+      213: -8919860720902734152
+    second: enemy_forest_energy_ball_6
+  - first:
+      213: -2322993154635192095
+    second: enemy_forest_energy_ball_7
+  - first:
+      213: -1602466595764246807
+    second: enemy_forest_energy_ball_8
+  - first:
+      213: -8568321344102242076
+    second: enemy_forest_energy_ball_9
+  - first:
+      213: -2889832942592605464
+    second: enemy_forest_energy_ball_10
+  - first:
+      213: 3372096256006536401
+    second: enemy_forest_energy_ball_11
+  - first:
+      213: 2450273642347876074
+    second: enemy_forest_energy_ball_12
+  - first:
+      213: 4170946985139209515
+    second: enemy_forest_energy_ball_13
+  - first:
+      213: -4447240791317430882
+    second: enemy_forest_energy_ball_14
+  - first:
+      213: -1781716695342907581
+    second: enemy_forest_energy_ball_15
+  - first:
+      213: -6957136906439364286
+    second: enemy_forest_energy_ball_16
+  - first:
+      213: 2866031707336913002
+    second: enemy_forest_energy_ball_17
+  - first:
+      213: 648355448965823379
+    second: enemy_forest_energy_ball_18
+  - first:
+      213: 1634798069254565167
+    second: enemy_forest_energy_ball_19
+  - first:
+      213: 8515969097035913442
+    second: enemy_forest_energy_ball_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 65
+        width: 1215
+        height: 1113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ab95c644cabd5f0800000000000000
+      internalID: -730801104642000306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_1
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1126
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55800a1d0236d55d0800000000000000
+      internalID: -3072190378189780907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_2
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 978
+        width: 135
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3d54e90609e6de0800000000000000
+      internalID: -1337973294635822115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_3
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 932
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f79c58b098b0e470800000000000000
+      internalID: 8421934234890704880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_4
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 806
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21078a67ab92e46c0800000000000000
+      internalID: -4157339525184983022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_5
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 722
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5cef06090ac6470800000000000000
+      internalID: 8389256747847435772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_6
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 674
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bef1ac0fe9463480800000000000000
+      internalID: -8919860720902734152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_7
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 662
+        width: 61
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e82e4a980213cfd0800000000000000
+      internalID: -2322993154635192095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_8
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 595
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6ea031f15e2c9e0800000000000000
+      internalID: -1602466595764246807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_9
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 521
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8636b6225371980800000000000000
+      internalID: -8568321344102242076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 425
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2cb8cef3045e7d0800000000000000
+      internalID: -2889832942592605464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcb1bfbda71cce20800000000000000
+      internalID: 3372096256006536401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_12
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 176
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeec5a645ee110220800000000000000
+      internalID: 2450273642347876074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_13
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 172
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2585323f2e22e930800000000000000
+      internalID: 4170946985139209515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_14
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 184
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9db5e2101a3842c0800000000000000
+      internalID: -4447240791317430882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_15
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 186
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ff3b30b121647e0800000000000000
+      internalID: -1781716695342907581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_16
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 81
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241fbe518d8437f90800000000000000
+      internalID: -6957136906439364286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_17
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 112
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60b2d627a036c720800000000000000
+      internalID: 2866031707336913002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_18
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 97
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bfbcf78db6ff800800000000000000
+      internalID: 648355448965823379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_19
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 83
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2da965be28ffa610800000000000000
+      internalID: 1634798069254565167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_forest_energy_ball_20
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 87
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8970336ccce2670800000000000000
+      internalID: 8515969097035913442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_forest_energy_ball_0: -730801104642000306
+      enemy_forest_energy_ball_1: -3072190378189780907
+      enemy_forest_energy_ball_10: -2889832942592605464
+      enemy_forest_energy_ball_11: 3372096256006536401
+      enemy_forest_energy_ball_12: 2450273642347876074
+      enemy_forest_energy_ball_13: 4170946985139209515
+      enemy_forest_energy_ball_14: -4447240791317430882
+      enemy_forest_energy_ball_15: -1781716695342907581
+      enemy_forest_energy_ball_16: -6957136906439364286
+      enemy_forest_energy_ball_17: 2866031707336913002
+      enemy_forest_energy_ball_18: 648355448965823379
+      enemy_forest_energy_ball_19: 1634798069254565167
+      enemy_forest_energy_ball_2: -1337973294635822115
+      enemy_forest_energy_ball_20: 8515969097035913442
+      enemy_forest_energy_ball_3: 8421934234890704880
+      enemy_forest_energy_ball_4: -4157339525184983022
+      enemy_forest_energy_ball_5: 8389256747847435772
+      enemy_forest_energy_ball_6: -8919860720902734152
+      enemy_forest_energy_ball_7: -2322993154635192095
+      enemy_forest_energy_ball_8: -1602466595764246807
+      enemy_forest_energy_ball_9: -8568321344102242076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

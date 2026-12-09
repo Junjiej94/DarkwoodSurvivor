@@ -1,0 +1,2264 @@
+fileFormatVersion: 2
+guid: 4bc9a85d1d0d24cd0800c16937fb7493
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6840221204564413362
+    second: cave_brute_walk_directions_0
+  - first:
+      213: -420047519638535071
+    second: cave_brute_walk_directions_1
+  - first:
+      213: 6886537176169882090
+    second: cave_brute_walk_directions_2
+  - first:
+      213: 2119349999322815535
+    second: cave_brute_walk_directions_3
+  - first:
+      213: -8498830327871104008
+    second: cave_brute_walk_directions_4
+  - first:
+      213: -4630343737542183655
+    second: cave_brute_walk_directions_5
+  - first:
+      213: 702605998108950577
+    second: cave_brute_walk_directions_6
+  - first:
+      213: 8734019752545201344
+    second: cave_brute_walk_directions_7
+  - first:
+      213: -1159779472439345630
+    second: cave_brute_walk_directions_8
+  - first:
+      213: -7163777243895525426
+    second: cave_brute_walk_directions_9
+  - first:
+      213: 8391791330538984069
+    second: cave_brute_walk_directions_10
+  - first:
+      213: 9096824174206292838
+    second: cave_brute_walk_directions_11
+  - first:
+      213: 3245161017090782221
+    second: cave_brute_walk_directions_12
+  - first:
+      213: 7741243363378459030
+    second: cave_brute_walk_directions_13
+  - first:
+      213: 4665438180323204025
+    second: cave_brute_walk_directions_14
+  - first:
+      213: 1539999055780732570
+    second: cave_brute_walk_directions_15
+  - first:
+      213: 7246338771176454515
+    second: cave_brute_walk_directions_16
+  - first:
+      213: -4896776847245428485
+    second: cave_brute_walk_directions_17
+  - first:
+      213: 274141808265236248
+    second: cave_brute_walk_directions_18
+  - first:
+      213: -63394558663756328
+    second: cave_brute_walk_directions_19
+  - first:
+      213: 8965892260705058628
+    second: cave_brute_walk_directions_20
+  - first:
+      213: 8862777099065506447
+    second: cave_brute_walk_directions_21
+  - first:
+      213: 2117045620746961522
+    second: cave_brute_walk_directions_22
+  - first:
+      213: 7668074106213996085
+    second: cave_brute_walk_directions_23
+  - first:
+      213: -7097144209937619451
+    second: cave_brute_walk_directions_24
+  - first:
+      213: 7413464652411589547
+    second: cave_brute_walk_directions_25
+  - first:
+      213: -2286716691963441622
+    second: cave_brute_walk_directions_26
+  - first:
+      213: 8081125075130846166
+    second: cave_brute_walk_directions_27
+  - first:
+      213: 7562013039820033772
+    second: cave_brute_walk_directions_28
+  - first:
+      213: 2663824134978733748
+    second: cave_brute_walk_directions_29
+  - first:
+      213: -3648698750887361876
+    second: cave_brute_walk_directions_30
+  - first:
+      213: 8746564423370304566
+    second: cave_brute_walk_directions_31
+  - first:
+      213: 3382075365005967782
+    second: cave_brute_walk_directions_32
+  - first:
+      213: 3680713761027332943
+    second: cave_brute_walk_directions_33
+  - first:
+      213: 8326942447225668179
+    second: cave_brute_walk_directions_34
+  - first:
+      213: 1029310795763445299
+    second: cave_brute_walk_directions_35
+  - first:
+      213: 5649298809557129431
+    second: cave_brute_walk_directions_36
+  - first:
+      213: 2665255977456429542
+    second: cave_brute_walk_directions_37
+  - first:
+      213: 1606156516049593294
+    second: cave_brute_walk_directions_38
+  - first:
+      213: 973600245899059100
+    second: cave_brute_walk_directions_39
+  - first:
+      213: -7442448121485725533
+    second: cave_brute_walk_directions_40
+  - first:
+      213: -156729374133472168
+    second: cave_brute_walk_directions_41
+  - first:
+      213: 4857007503628482773
+    second: cave_brute_walk_directions_42
+  - first:
+      213: 2077972860688938906
+    second: cave_brute_walk_directions_43
+  - first:
+      213: -5622919168223264214
+    second: cave_brute_walk_directions_44
+  - first:
+      213: 6393823081336925803
+    second: cave_brute_walk_directions_45
+  - first:
+      213: -3015113207751402724
+    second: cave_brute_walk_directions_46
+  - first:
+      213: 8675613915316690750
+    second: cave_brute_walk_directions_47
+  - first:
+      213: -8288125618649935783
+    second: cave_brute_walk_directions_48
+  - first:
+      213: -4742121075231601074
+    second: cave_brute_walk_directions_49
+  - first:
+      213: 9019399357612841233
+    second: cave_brute_walk_directions_50
+  - first:
+      213: -8686941894710733195
+    second: cave_brute_walk_directions_51
+  - first:
+      213: 2535546246435825799
+    second: cave_brute_walk_directions_52
+  - first:
+      213: 7597126551768358725
+    second: cave_brute_walk_directions_53
+  - first:
+      213: -4506288853614232474
+    second: cave_brute_walk_directions_54
+  - first:
+      213: 8777047549924890027
+    second: cave_brute_walk_directions_55
+  - first:
+      213: 6727890302792206593
+    second: cave_brute_walk_directions_56
+  - first:
+      213: -5021646296493731767
+    second: cave_brute_walk_directions_57
+  - first:
+      213: 6720259308029617329
+    second: cave_brute_walk_directions_58
+  - first:
+      213: 8947262821842367611
+    second: cave_brute_walk_directions_59
+  - first:
+      213: 3940199675712387308
+    second: cave_brute_walk_directions_60
+  - first:
+      213: -8383697083912266721
+    second: cave_brute_walk_directions_61
+  - first:
+      213: -1165651019702977471
+    second: cave_brute_walk_directions_62
+  - first:
+      213: 1909393181966144543
+    second: cave_brute_walk_directions_63
+  - first:
+      213: -6959830299272280095
+    second: cave_brute_walk_directions_64
+  - first:
+      213: 9027286436167744870
+    second: cave_brute_walk_directions_65
+  - first:
+      213: 8124105757632912396
+    second: cave_brute_walk_directions_66
+  - first:
+      213: -7217085941358699722
+    second: cave_brute_walk_directions_67
+  - first:
+      213: 4920431289779810756
+    second: cave_brute_walk_directions_68
+  - first:
+      213: 344903863341071696
+    second: cave_brute_walk_directions_69
+  - first:
+      213: -4435746981646475238
+    second: cave_brute_walk_directions_70
+  - first:
+      213: 6313831811350740407
+    second: cave_brute_walk_directions_71
+  - first:
+      213: -178420479522923044
+    second: cave_brute_walk_directions_72
+  - first:
+      213: -5023337366557863264
+    second: cave_brute_walk_directions_73
+  - first:
+      213: -9136141175137519041
+    second: cave_brute_walk_directions_74
+  - first:
+      213: -3911242426128139549
+    second: cave_brute_walk_directions_75
+  - first:
+      213: -1299888115311397026
+    second: cave_brute_walk_directions_76
+  - first:
+      213: -944514551487434271
+    second: cave_brute_walk_directions_77
+  - first:
+      213: -7538929763432503778
+    second: cave_brute_walk_directions_78
+  - first:
+      213: -4075626960673464828
+    second: cave_brute_walk_directions_79
+  - first:
+      213: 8804256113274579702
+    second: cave_brute_walk_directions_80
+  - first:
+      213: 4115228299541627906
+    second: cave_brute_walk_directions_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 907
+        width: 296
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44f7d43e07a211a0800000000000000
+      internalID: -6840221204564413362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_1
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1216
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1644923a101bb2af0800000000000000
+      internalID: -420047519638535071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 911
+        width: 350
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1a0264315e19f50800000000000000
+      internalID: 6886537176169882090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_3
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 919
+        width: 230
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c5c587891796d10800000000000000
+      internalID: 2119349999322815535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_4
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 921
+        width: 240
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb1de478d61e0a80800000000000000
+      internalID: -8498830327871104008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_5
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1181
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915f7df37e6bdbfb0800000000000000
+      internalID: -4630343737542183655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_6
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1147
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130c756ce6820c900800000000000000
+      internalID: 702605998108950577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_7
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1179
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cca3bba0b8753970800000000000000
+      internalID: 8734019752545201344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_8
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1143
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e767fe6b2a7efe0800000000000000
+      internalID: -1159779472439345630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_9
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1115
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf849f4d86259c90800000000000000
+      internalID: -7163777243895525426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_10
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1120
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5829af5e0c1a57470800000000000000
+      internalID: 8391791330538984069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_11
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1113
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66390cfa3696e3e70800000000000000
+      internalID: 9096824174206292838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1070
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0434ae50c0290d20800000000000000
+      internalID: 3245161017090782221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_13
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1087
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691f50af2db6e6b60800000000000000
+      internalID: 7741243363378459030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_14
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1052
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb95b37e47feb040800000000000000
+      internalID: 4665438180323204025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_15
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1080
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e5f326bfc2f5510800000000000000
+      internalID: 1539999055780732570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_16
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1056
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379fc1a38ba209460800000000000000
+      internalID: 7246338771176454515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_17
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1028
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf83493d6672b0cb0800000000000000
+      internalID: -4896776847245428485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_18
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1017
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f8bbba582fdc300800000000000000
+      internalID: 274141808265236248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_19
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1018
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5772a1cf6ce1ff0800000000000000
+      internalID: -63394558663756328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_20
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 984
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fbfbdf18f3d6c70800000000000000
+      internalID: 8965892260705058628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_21
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 931
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a344980d8eefa70800000000000000
+      internalID: 8862777099065506447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_22
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 955
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2724be586c1416d10800000000000000
+      internalID: 2117045620746961522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_23
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 943
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536914cb5c87a6a60800000000000000
+      internalID: 7668074106213996085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_24
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 955
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506a2fe71f0e18d90800000000000000
+      internalID: -7097144209937619451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_25
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 905
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba358e9b2dae1e660800000000000000
+      internalID: 7413464652411589547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_26
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 919
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e0091c843f340e0800000000000000
+      internalID: -2286716691963441622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_27
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 613
+        width: 294
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db0da0b07ce52070800000000000000
+      internalID: 8081125075130846166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_28
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 907
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee48516bcaa1f860800000000000000
+      internalID: 7562013039820033772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 604
+        width: 322
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6058defedc7f420800000000000000
+      internalID: 2663824134978733748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_30
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 909
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca282f451d73d5dc0800000000000000
+      internalID: -3648698750887361876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_31
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 604
+        width: 328
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c6e04700a026970800000000000000
+      internalID: 8746564423370304566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_32
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 774
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1c7ce10ab8fee20800000000000000
+      internalID: 3382075365005967782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_33
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 618
+        width: 294
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b1de51aa5841330800000000000000
+      internalID: 3680713761027332943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_34
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 774
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3520208a90e3f8370800000000000000
+      internalID: 8326942447225668179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_35
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 675
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e64f817b8d84e00800000000000000
+      internalID: 1029310795763445299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_36
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 658
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d890b50657566e40800000000000000
+      internalID: 5649298809557129431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_37
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 662
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9e6cbb034ecf420800000000000000
+      internalID: 2665255977456429542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_38
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 620
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3a0d077d63a4610800000000000000
+      internalID: 1606156516049593294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_39
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 624
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fdb0ae34ce28d00800000000000000
+      internalID: 973600245899059100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_40
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 634
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0f1938ddc17b890800000000000000
+      internalID: -7442448121485725533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_41
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 622
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854b7e0f67f23ddf0800000000000000
+      internalID: -156729374133472168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_42
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 612
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8be2d479e876340800000000000000
+      internalID: 4857007503628482773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_43
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 622
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a973446ae4176dc10800000000000000
+      internalID: 2077972860688938906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_44
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 614
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224159dec067f1b0800000000000000
+      internalID: -5622919168223264214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_45
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 287
+        width: 328
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ee7cf673c6bb850800000000000000
+      internalID: 6393823081336925803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_46
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 326
+        width: 282
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b9366238a2826d0800000000000000
+      internalID: -3015113207751402724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_47
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 590
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f13eef3e8f56870800000000000000
+      internalID: 8675613915316690750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_48
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 120
+        width: 336
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9505e8689a9aafc80800000000000000
+      internalID: -8288125618649935783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_49
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 281
+        width: 316
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e4de4c10a903eb0800000000000000
+      internalID: -4742121075231601074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_50
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 538
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11956edcde75b2d70800000000000000
+      internalID: 9019399357612841233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_51
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 451
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576de454f58c17780800000000000000
+      internalID: -8686941894710733195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_52
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788e16290e1103320800000000000000
+      internalID: 2535546246435825799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_53
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 431
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f57d7f85a6e6960800000000000000
+      internalID: 7597126551768358725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_54
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 411
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c7509b9227671c0800000000000000
+      internalID: -4506288853614232474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_55
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 376
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba55cfd6e365ec970800000000000000
+      internalID: 8777047549924890027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_56
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 372
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10989b1a5944e5d50800000000000000
+      internalID: 6727890302792206593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_57
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 372
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940d5d59c478f4ab0800000000000000
+      internalID: -5021646296493731767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_58
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 308
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b42e953c38234d50800000000000000
+      internalID: 6720259308029617329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_59
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 322
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7439ffb1201b2c70800000000000000
+      internalID: 8947262821842367611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_60
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 314
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce832fe9ab66ea630800000000000000
+      internalID: 3940199675712387308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_61
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 13
+        width: 236
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c5ee0cbef17ab80800000000000000
+      internalID: -8383697083912266721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_62
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 308
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c388ec296c2dfe0800000000000000
+      internalID: -1165651019702977471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_63
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 234
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1415ab8bf68f7a10800000000000000
+      internalID: 1909393181966144543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_64
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 0
+        width: 270
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e700e2b737b96f90800000000000000
+      internalID: -6959830299272280095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_65
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 0
+        width: 232
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dfa716f2d574d70800000000000000
+      internalID: 9027286436167744870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_66
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 296
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c5a69a42f9eb070800000000000000
+      internalID: 8124105757632912396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_67
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b59d7f292c7db90800000000000000
+      internalID: -7217085941358699722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_68
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 277
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1fa014032e84440800000000000000
+      internalID: 4920431289779810756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_69
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 267
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dba108c3859c400800000000000000
+      internalID: 344903863341071696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_70
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 207
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10637d2f9f0172c0800000000000000
+      internalID: -4435746981646475238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_71
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 217
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd3f1f849c3f9750800000000000000
+      internalID: 6313831811350740407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_72
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 189
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd9169e48f168df0800000000000000
+      internalID: -178420479522923044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_73
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 193
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a25f57a745894ab0800000000000000
+      internalID: -5023337366557863264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_74
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 150
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3abb1ea108e53180800000000000000
+      internalID: -9136141175137519041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_75
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 164
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eaf1307cb978b9c0800000000000000
+      internalID: -3911242426128139549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_76
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 160
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57bc1f65aed5fde0800000000000000
+      internalID: -1299888115311397026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_77
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 164
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e17769050964e2f0800000000000000
+      internalID: -944514551487434271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_78
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 98
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e166cf7b257506790800000000000000
+      internalID: -7538929763432503778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_79
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 98
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e9d047fd67077c0800000000000000
+      internalID: -4075626960673464828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_80
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 42
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faea4fb9400f2a70800000000000000
+      internalID: 8804256113274579702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_brute_walk_directions_81
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 63
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20440d3c55a3c1930800000000000000
+      internalID: 4115228299541627906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cave_brute_walk_directions_0: -6840221204564413362
+      cave_brute_walk_directions_1: -420047519638535071
+      cave_brute_walk_directions_10: 8391791330538984069
+      cave_brute_walk_directions_11: 9096824174206292838
+      cave_brute_walk_directions_12: 3245161017090782221
+      cave_brute_walk_directions_13: 7741243363378459030
+      cave_brute_walk_directions_14: 4665438180323204025
+      cave_brute_walk_directions_15: 1539999055780732570
+      cave_brute_walk_directions_16: 7246338771176454515
+      cave_brute_walk_directions_17: -4896776847245428485
+      cave_brute_walk_directions_18: 274141808265236248
+      cave_brute_walk_directions_19: -63394558663756328
+      cave_brute_walk_directions_2: 6886537176169882090
+      cave_brute_walk_directions_20: 8965892260705058628
+      cave_brute_walk_directions_21: 8862777099065506447
+      cave_brute_walk_directions_22: 2117045620746961522
+      cave_brute_walk_directions_23: 7668074106213996085
+      cave_brute_walk_directions_24: -7097144209937619451
+      cave_brute_walk_directions_25: 7413464652411589547
+      cave_brute_walk_directions_26: -2286716691963441622
+      cave_brute_walk_directions_27: 8081125075130846166
+      cave_brute_walk_directions_28: 7562013039820033772
+      cave_brute_walk_directions_29: 2663824134978733748
+      cave_brute_walk_directions_3: 2119349999322815535
+      cave_brute_walk_directions_30: -3648698750887361876
+      cave_brute_walk_directions_31: 8746564423370304566
+      cave_brute_walk_directions_32: 3382075365005967782
+      cave_brute_walk_directions_33: 3680713761027332943
+      cave_brute_walk_directions_34: 8326942447225668179
+      cave_brute_walk_directions_35: 1029310795763445299
+      cave_brute_walk_directions_36: 5649298809557129431
+      cave_brute_walk_directions_37: 2665255977456429542
+      cave_brute_walk_directions_38: 1606156516049593294
+      cave_brute_walk_directions_39: 973600245899059100
+      cave_brute_walk_directions_4: -8498830327871104008
+      cave_brute_walk_directions_40: -7442448121485725533
+      cave_brute_walk_directions_41: -156729374133472168
+      cave_brute_walk_directions_42: 4857007503628482773
+      cave_brute_walk_directions_43: 2077972860688938906
+      cave_brute_walk_directions_44: -5622919168223264214
+      cave_brute_walk_directions_45: 6393823081336925803
+      cave_brute_walk_directions_46: -3015113207751402724
+      cave_brute_walk_directions_47: 8675613915316690750
+      cave_brute_walk_directions_48: -8288125618649935783
+      cave_brute_walk_directions_49: -4742121075231601074
+      cave_brute_walk_directions_5: -4630343737542183655
+      cave_brute_walk_directions_50: 9019399357612841233
+      cave_brute_walk_directions_51: -8686941894710733195
+      cave_brute_walk_directions_52: 2535546246435825799
+      cave_brute_walk_directions_53: 7597126551768358725
+      cave_brute_walk_directions_54: -4506288853614232474
+      cave_brute_walk_directions_55: 8777047549924890027
+      cave_brute_walk_directions_56: 6727890302792206593
+      cave_brute_walk_directions_57: -5021646296493731767
+      cave_brute_walk_directions_58: 6720259308029617329
+      cave_brute_walk_directions_59: 8947262821842367611
+      cave_brute_walk_directions_6: 702605998108950577
+      cave_brute_walk_directions_60: 3940199675712387308
+      cave_brute_walk_directions_61: -8383697083912266721
+      cave_brute_walk_directions_62: -1165651019702977471
+      cave_brute_walk_directions_63: 1909393181966144543
+      cave_brute_walk_directions_64: -6959830299272280095
+      cave_brute_walk_directions_65: 9027286436167744870
+      cave_brute_walk_directions_66: 8124105757632912396
+      cave_brute_walk_directions_67: -7217085941358699722
+      cave_brute_walk_directions_68: 4920431289779810756
+      cave_brute_walk_directions_69: 344903863341071696
+      cave_brute_walk_directions_7: 8734019752545201344
+      cave_brute_walk_directions_70: -4435746981646475238
+      cave_brute_walk_directions_71: 6313831811350740407
+      cave_brute_walk_directions_72: -178420479522923044
+      cave_brute_walk_directions_73: -5023337366557863264
+      cave_brute_walk_directions_74: -9136141175137519041
+      cave_brute_walk_directions_75: -3911242426128139549
+      cave_brute_walk_directions_76: -1299888115311397026
+      cave_brute_walk_directions_77: -944514551487434271
+      cave_brute_walk_directions_78: -7538929763432503778
+      cave_brute_walk_directions_79: -4075626960673464828
+      cave_brute_walk_directions_8: -1159779472439345630
+      cave_brute_walk_directions_80: 8804256113274579702
+      cave_brute_walk_directions_81: 4115228299541627906
+      cave_brute_walk_directions_9: -7163777243895525426
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -8,7 +8,9 @@ public partial class ForestGame
         public Vector2 point;
         public int kind, hp, maxHp, attacks;
         public bool alerted;
-        public float ready, barrierEnd, pathReady;
+        public float ready, barrierEnd, pathReady, attackEnd, walkPhase;
+        public int attackFacing, walkFacing;
+        public bool walking;
         public Vector2Int goal;
         public System.Collections.Generic.List<Vector2Int> path;
         public SpriteRenderer art;
@@ -25,7 +27,7 @@ public partial class ForestGame
         public SpriteRenderer art;
     }
 
-    Sprite bowArrow, staffMagicOrb;
+    Sprite bowArrow, staffMagicOrb, enemyForestEnergyBall, caveSpiderWebBall, caveBossEnergyBall;
 
     Enemy NewEnemy(Vector2Int cell, int kind)
     {
@@ -51,7 +53,9 @@ public partial class ForestGame
             Sprite art = EnemyArt(enemy.kind);
             Color tint = enemy.kind == 3 ? new Color(.7f, .1f, .24f) : enemy.kind == 2 ? new Color(.83f, .3f, .12f) :
                 enemy.kind == 1 ? new Color(.68f, .32f, .76f) : new Color(.8f, .22f, .28f);
-            ForestAnimatedActor prefab = EnemyPrefab(enemy.kind);
+            // Cave prefabs reuse forest Animator controllers. Render cave enemies directly,
+            // so their generated cave walk-sheet is the only system that writes the sprite.
+            ForestAnimatedActor prefab = InCave ? null : EnemyPrefab(enemy.kind);
             enemy.animation = SpawnActor(prefab, enemy.point, enemy.Size, 2);
             enemy.art = enemy.animation ? enemy.animation.mainSprite : DrawSprite("Enemy", art, tint, enemy.point, enemy.Size, 2);
             enemies.Add(enemy);
@@ -63,6 +67,7 @@ public partial class ForestGame
         WakeEnemies();
         foreach (Enemy enemy in enemies)
         {
+            enemy.walking = false;
             Vector2 delta = position - enemy.point;
             float distance = delta.magnitude;
             bool sanctuary = safe.Contains(Cell(position));
@@ -74,8 +79,16 @@ public partial class ForestGame
             float reach = enemy.kind == 0 ? 1.05f : enemy.kind == 1 ? 6 : enemy.kind + .3f;
             if (distance > reach)
             {
+                Vector2 previous = enemy.point;
                 Vector2 next = FollowPath(enemy, reach, dt);
                 if (!safe.Contains(Cell(next))) enemy.point = next;
+                Vector2 moved = enemy.point - previous;
+                if (moved.sqrMagnitude > .000001f)
+                {
+                    enemy.walking = true;
+                    enemy.walkFacing = EnemyAttackFacing(moved);
+                    enemy.walkPhase += dt * EnemyWalkFramesPerSecond;
+                }
                 if (enemy.animation) enemy.animation.transform.position = enemy.point;
                 else enemy.art.transform.position = enemy.point;
             }
@@ -84,7 +97,13 @@ public partial class ForestGame
             if (enemy.kind >= 2 && distance > 8) continue;
             enemy.ready = time + (enemy.kind >= 2 ? 1.6f : 1.1f);
             enemy.attacks++;
-            if (enemy.animation) enemy.animation.Trigger("Attack");
+            if (enemy.animation)
+            {
+                // Match the attack pose to the direction used by the projectile.
+                enemy.animation.Face(delta);
+                enemy.animation.Trigger("Attack");
+            }
+            else StartEnemyAttack(enemy, delta);
             if (enemy.kind >= 2) SmashTrees(enemy.point, enemy.Size / 2 + 1);
             int damage = enemy.kind + room + 1;
             if (enemy.kind == 3 && enemy.attacks % 4 == 0)
@@ -104,8 +123,43 @@ public partial class ForestGame
         }
     }
 
-    void EnemyShot(Enemy enemy, Vector2 direction, int damage) =>
-        SpawnShot(enemy.point, direction, damage, 12, false, InCave ? new Color(.6f, .8f, .85f) : new Color(1, .2f, .48f), enemy.kind >= 2);
+    void EnemyShot(Enemy enemy, Vector2 direction, int damage)
+    {
+        Sprite projectile = null;
+        float projectileSize = .18f;
+        bool rotateWithDirection = false;
+        Color color = InCave ? new Color(.6f, .8f, .85f) : new Color(1, .2f, .48f);
+
+        if (InCave && enemy.kind == 1)
+        {
+            projectile = ProjectileSprite("Projectiles/cave_spider_web_ball", ref caveSpiderWebBall);
+            projectileSize = .5f;
+            color = Color.white;
+        }
+        else if (InCave && enemy.kind == 3)
+        {
+            projectile = ProjectileSprite("Projectiles/cave_boss_energy_ball", ref caveBossEnergyBall);
+            projectileSize = .65f;
+            color = Color.white;
+        }
+        else if (!InCave && enemy.kind == 1)
+        {
+            // The mushroom archer fires the same directional arrow as the player bow.
+            projectile = ProjectileSprite("Projectiles/bow_arrow", ref bowArrow);
+            projectileSize = .8f;
+            rotateWithDirection = true;
+            color = Color.white;
+        }
+        else if (!InCave && enemy.kind >= 2)
+        {
+            projectile = ProjectileSprite("Projectiles/enemy_forest_energy_ball", ref enemyForestEnergyBall);
+            projectileSize = .48f;
+            color = Color.white;
+        }
+
+        SpawnShot(enemy.point, direction, damage, 12, false, color, enemy.kind >= 2,
+            projectile, projectileSize, rotateWithDirection);
+    }
 
     Enemy Aim(float range, bool priority)
     {
@@ -208,7 +262,6 @@ public partial class ForestGame
         if (Random.value < .55f) AddDrop("mana", enemy.point + Vector2.up * .25f, 1);
         if (Random.value < .25f) AddDrop("heart", enemy.point + Vector2.left * .25f, 1);
         if (enemy != boss) return;
-        portal = DrawSprite("Exit", ringSprite, Color.white, Point(bossTile), 2, 1);
-        portal.color = new Color(.4f, .8f, 1);
+        BeginBossEpilogue();
     }
 }

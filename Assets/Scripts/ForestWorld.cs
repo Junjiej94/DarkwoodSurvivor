@@ -37,6 +37,8 @@ public partial class ForestGame
         portal = null;
         backdrop = null;
         lastWakeCell = new Vector2Int(-100, -100);
+        LoadEnemyAttackAnimations();
+        LoadEnemyWalkAnimations();
         ReadMap();
         view.backgroundColor = InCave ? new Color(.035f, .035f, .065f) : new Color(.09f, .16f, .12f);
         var spawn = new Vector2Int(Random.Range((Columns - 350) / 2, (Columns - 350) / 2 + 350),
@@ -219,6 +221,7 @@ public partial class ForestGame
 
     void RefreshView()
     {
+        TickEnemyAttackAnimations();
         view.transform.position = new Vector3(position.x, position.y, -10);
         if (backdrop) backdrop.transform.position = position;
         if (playerAnimation) playerAnimation.transform.position = position;

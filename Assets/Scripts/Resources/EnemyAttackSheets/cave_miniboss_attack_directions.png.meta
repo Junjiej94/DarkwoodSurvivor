@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 7c934a2152dd549ef9db027659af6e23
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3682709367177494576
+    second: cave_miniboss_attack_directions_0
+  - first:
+      213: -3362728413929254268
+    second: cave_miniboss_attack_directions_1
+  - first:
+      213: -119075596103573068
+    second: cave_miniboss_attack_directions_2
+  - first:
+      213: 3622378433411639771
+    second: cave_miniboss_attack_directions_3
+  - first:
+      213: -2160792877483322077
+    second: cave_miniboss_attack_directions_4
+  - first:
+      213: 1753322553852679860
+    second: cave_miniboss_attack_directions_5
+  - first:
+      213: -6659182968951014431
+    second: cave_miniboss_attack_directions_6
+  - first:
+      213: 419719771526172707
+    second: cave_miniboss_attack_directions_7
+  - first:
+      213: -4044334025058794778
+    second: cave_miniboss_attack_directions_8
+  - first:
+      213: 4218185617789844514
+    second: cave_miniboss_attack_directions_9
+  - first:
+      213: -6493648828294391708
+    second: cave_miniboss_attack_directions_10
+  - first:
+      213: 5436158510345315216
+    second: cave_miniboss_attack_directions_11
+  - first:
+      213: 2972941719270043001
+    second: cave_miniboss_attack_directions_12
+  - first:
+      213: -6836179095400958575
+    second: cave_miniboss_attack_directions_13
+  - first:
+      213: -5035979130783417419
+    second: cave_miniboss_attack_directions_14
+  - first:
+      213: 4939990217331064839
+    second: cave_miniboss_attack_directions_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1448
+        height: 1086
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfb166a75364ecc0800000000000000
+      internalID: -3682709367177494576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_1
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 21
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48252a3f2503551d0800000000000000
+      internalID: -3362728413929254268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_2
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 58
+        width: 358
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b124d05065f85ef0800000000000000
+      internalID: -119075596103573068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_3
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 11
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd969853ef5454230800000000000000
+      internalID: 3622378433411639771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 22
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325996883525302e0800000000000000
+      internalID: -2160792877483322077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_5
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 17
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6d11fb29d055810800000000000000
+      internalID: 1753322553852679860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_6
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 17
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebf7512f54d593a0800000000000000
+      internalID: -6659182968951014431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_7
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 21
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320960f88e423d500800000000000000
+      internalID: 419719771526172707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_8
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 21
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2485bc1a3afd7c0800000000000000
+      internalID: -4044334025058794778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_9
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 17
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c760178710a8a30800000000000000
+      internalID: 4218185617789844514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_10
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 21
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4689165abcce1e5a0800000000000000
+      internalID: -6493648828294391708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_11
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 7
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09369d7fc5d117b40800000000000000
+      internalID: 5436158510345315216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_12
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 21
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97da70b0eb2024920800000000000000
+      internalID: 2972941719270043001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_13
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195bca515530121a0800000000000000
+      internalID: -6836179095400958575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_14
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 15
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbbf5d89ab9c1ab0800000000000000
+      internalID: -5035979130783417419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave_miniboss_attack_directions_15
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 12
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7004ce1fdee5e8440800000000000000
+      internalID: 4939990217331064839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cave_miniboss_attack_directions_0: -3682709367177494576
+      cave_miniboss_attack_directions_1: -3362728413929254268
+      cave_miniboss_attack_directions_10: -6493648828294391708
+      cave_miniboss_attack_directions_11: 5436158510345315216
+      cave_miniboss_attack_directions_12: 2972941719270043001
+      cave_miniboss_attack_directions_13: -6836179095400958575
+      cave_miniboss_attack_directions_14: -5035979130783417419
+      cave_miniboss_attack_directions_15: 4939990217331064839
+      cave_miniboss_attack_directions_2: -119075596103573068
+      cave_miniboss_attack_directions_3: 3622378433411639771
+      cave_miniboss_attack_directions_4: -2160792877483322077
+      cave_miniboss_attack_directions_5: 1753322553852679860
+      cave_miniboss_attack_directions_6: -6659182968951014431
+      cave_miniboss_attack_directions_7: 419719771526172707
+      cave_miniboss_attack_directions_8: -4044334025058794778
+      cave_miniboss_attack_directions_9: 4218185617789844514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

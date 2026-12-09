@@ -1,0 +1,4656 @@
+fileFormatVersion: 2
+guid: da4b64917e5c54bb28dc05acb9da5772
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3962659188626035881
+    second: forest_miniboss_walk_directions_0
+  - first:
+      213: -9039254662054305536
+    second: forest_miniboss_walk_directions_1
+  - first:
+      213: -5357646147364665328
+    second: forest_miniboss_walk_directions_2
+  - first:
+      213: 6990338137598839054
+    second: forest_miniboss_walk_directions_3
+  - first:
+      213: 5180205592421365759
+    second: forest_miniboss_walk_directions_4
+  - first:
+      213: 3274653252421420009
+    second: forest_miniboss_walk_directions_5
+  - first:
+      213: 3055045184596128519
+    second: forest_miniboss_walk_directions_6
+  - first:
+      213: 5369165261293928983
+    second: forest_miniboss_walk_directions_7
+  - first:
+      213: 7424520707368638729
+    second: forest_miniboss_walk_directions_8
+  - first:
+      213: -398330462651978534
+    second: forest_miniboss_walk_directions_9
+  - first:
+      213: 3103313269380902334
+    second: forest_miniboss_walk_directions_10
+  - first:
+      213: -1362168827393202933
+    second: forest_miniboss_walk_directions_11
+  - first:
+      213: -3089416321997762159
+    second: forest_miniboss_walk_directions_12
+  - first:
+      213: 1155495049415273759
+    second: forest_miniboss_walk_directions_13
+  - first:
+      213: -7320746382258152246
+    second: forest_miniboss_walk_directions_14
+  - first:
+      213: 7790905538725487685
+    second: forest_miniboss_walk_directions_15
+  - first:
+      213: 8299195786639850507
+    second: forest_miniboss_walk_directions_16
+  - first:
+      213: 5645238715713581267
+    second: forest_miniboss_walk_directions_17
+  - first:
+      213: 7678478806395445102
+    second: forest_miniboss_walk_directions_18
+  - first:
+      213: -7792561067193431202
+    second: forest_miniboss_walk_directions_19
+  - first:
+      213: -6443249528618789525
+    second: forest_miniboss_walk_directions_20
+  - first:
+      213: -3021871397706066548
+    second: forest_miniboss_walk_directions_21
+  - first:
+      213: -6061541132618367607
+    second: forest_miniboss_walk_directions_22
+  - first:
+      213: 3066479056254742105
+    second: forest_miniboss_walk_directions_23
+  - first:
+      213: -1847561979045638129
+    second: forest_miniboss_walk_directions_24
+  - first:
+      213: -6042667575982311447
+    second: forest_miniboss_walk_directions_25
+  - first:
+      213: -1363709815646439659
+    second: forest_miniboss_walk_directions_26
+  - first:
+      213: -8412123988195814017
+    second: forest_miniboss_walk_directions_27
+  - first:
+      213: -5587787578891338552
+    second: forest_miniboss_walk_directions_28
+  - first:
+      213: -6551120122205321814
+    second: forest_miniboss_walk_directions_29
+  - first:
+      213: -6011919089991683611
+    second: forest_miniboss_walk_directions_30
+  - first:
+      213: -2907407394133366733
+    second: forest_miniboss_walk_directions_31
+  - first:
+      213: 7274483990869280089
+    second: forest_miniboss_walk_directions_32
+  - first:
+      213: 6619673604222618775
+    second: forest_miniboss_walk_directions_33
+  - first:
+      213: -8468694201426356371
+    second: forest_miniboss_walk_directions_34
+  - first:
+      213: -5526065143452434667
+    second: forest_miniboss_walk_directions_35
+  - first:
+      213: -2094015165906260275
+    second: forest_miniboss_walk_directions_36
+  - first:
+      213: 3256711438990050449
+    second: forest_miniboss_walk_directions_37
+  - first:
+      213: 8628078868022530982
+    second: forest_miniboss_walk_directions_38
+  - first:
+      213: 2446487187232735739
+    second: forest_miniboss_walk_directions_39
+  - first:
+      213: 3727892941754355918
+    second: forest_miniboss_walk_directions_40
+  - first:
+      213: 4710849210747401532
+    second: forest_miniboss_walk_directions_41
+  - first:
+      213: -511195736409842914
+    second: forest_miniboss_walk_directions_42
+  - first:
+      213: 5629127836363586017
+    second: forest_miniboss_walk_directions_43
+  - first:
+      213: -14967473630225275
+    second: forest_miniboss_walk_directions_44
+  - first:
+      213: -7275763680127517654
+    second: forest_miniboss_walk_directions_45
+  - first:
+      213: -955072162088745130
+    second: forest_miniboss_walk_directions_46
+  - first:
+      213: 1563182363855881356
+    second: forest_miniboss_walk_directions_47
+  - first:
+      213: 6511590367599543355
+    second: forest_miniboss_walk_directions_48
+  - first:
+      213: -4528843863162755139
+    second: forest_miniboss_walk_directions_49
+  - first:
+      213: 3989960892296525559
+    second: forest_miniboss_walk_directions_50
+  - first:
+      213: 161779570968449539
+    second: forest_miniboss_walk_directions_51
+  - first:
+      213: -5305992578233793742
+    second: forest_miniboss_walk_directions_52
+  - first:
+      213: -68812102374148949
+    second: forest_miniboss_walk_directions_53
+  - first:
+      213: -3429491481143365858
+    second: forest_miniboss_walk_directions_54
+  - first:
+      213: 2475209265330188597
+    second: forest_miniboss_walk_directions_55
+  - first:
+      213: 1313823495154132424
+    second: forest_miniboss_walk_directions_56
+  - first:
+      213: -8561451688853313967
+    second: forest_miniboss_walk_directions_57
+  - first:
+      213: -2573381069524004506
+    second: forest_miniboss_walk_directions_58
+  - first:
+      213: -8250375994389485291
+    second: forest_miniboss_walk_directions_59
+  - first:
+      213: -2806344505344183909
+    second: forest_miniboss_walk_directions_60
+  - first:
+      213: -7087541672714505523
+    second: forest_miniboss_walk_directions_61
+  - first:
+      213: 7878883028459701093
+    second: forest_miniboss_walk_directions_62
+  - first:
+      213: -2733392781645082074
+    second: forest_miniboss_walk_directions_63
+  - first:
+      213: -4710207941669493029
+    second: forest_miniboss_walk_directions_64
+  - first:
+      213: 3758979311399062491
+    second: forest_miniboss_walk_directions_65
+  - first:
+      213: 4296947035475774776
+    second: forest_miniboss_walk_directions_66
+  - first:
+      213: 7940126675151597260
+    second: forest_miniboss_walk_directions_67
+  - first:
+      213: 4066104073716059000
+    second: forest_miniboss_walk_directions_68
+  - first:
+      213: 167699041622154013
+    second: forest_miniboss_walk_directions_69
+  - first:
+      213: 7463602448945169189
+    second: forest_miniboss_walk_directions_70
+  - first:
+      213: 1891250089374111865
+    second: forest_miniboss_walk_directions_71
+  - first:
+      213: -647412962194112331
+    second: forest_miniboss_walk_directions_72
+  - first:
+      213: 7402285384251605480
+    second: forest_miniboss_walk_directions_73
+  - first:
+      213: 1538782676862583298
+    second: forest_miniboss_walk_directions_74
+  - first:
+      213: -6804799563196410869
+    second: forest_miniboss_walk_directions_75
+  - first:
+      213: 6600423105642887099
+    second: forest_miniboss_walk_directions_76
+  - first:
+      213: 7159697516916907457
+    second: forest_miniboss_walk_directions_77
+  - first:
+      213: 4432150589136532972
+    second: forest_miniboss_walk_directions_78
+  - first:
+      213: 9193197259976780969
+    second: forest_miniboss_walk_directions_79
+  - first:
+      213: -7399151704256002053
+    second: forest_miniboss_walk_directions_80
+  - first:
+      213: 517131449817967001
+    second: forest_miniboss_walk_directions_81
+  - first:
+      213: 8982117552572264854
+    second: forest_miniboss_walk_directions_82
+  - first:
+      213: -2557031228830053270
+    second: forest_miniboss_walk_directions_83
+  - first:
+      213: 1119239520449821603
+    second: forest_miniboss_walk_directions_84
+  - first:
+      213: -4706885895982854444
+    second: forest_miniboss_walk_directions_85
+  - first:
+      213: 7361972062533351722
+    second: forest_miniboss_walk_directions_86
+  - first:
+      213: 5453819234135328341
+    second: forest_miniboss_walk_directions_87
+  - first:
+      213: 1208978391056025357
+    second: forest_miniboss_walk_directions_88
+  - first:
+      213: -82528513651970456
+    second: forest_miniboss_walk_directions_89
+  - first:
+      213: 5510762992590997460
+    second: forest_miniboss_walk_directions_90
+  - first:
+      213: 25948637610456258
+    second: forest_miniboss_walk_directions_91
+  - first:
+      213: -7180745244413557810
+    second: forest_miniboss_walk_directions_92
+  - first:
+      213: -5868296584189482688
+    second: forest_miniboss_walk_directions_93
+  - first:
+      213: 8783304556482549923
+    second: forest_miniboss_walk_directions_94
+  - first:
+      213: -402023891547848254
+    second: forest_miniboss_walk_directions_95
+  - first:
+      213: 4154387434770641267
+    second: forest_miniboss_walk_directions_96
+  - first:
+      213: 3416421679397307499
+    second: forest_miniboss_walk_directions_97
+  - first:
+      213: 1077946725888676084
+    second: forest_miniboss_walk_directions_98
+  - first:
+      213: -904465403509809097
+    second: forest_miniboss_walk_directions_99
+  - first:
+      213: -8161061392482354023
+    second: forest_miniboss_walk_directions_100
+  - first:
+      213: -1755791630294559617
+    second: forest_miniboss_walk_directions_101
+  - first:
+      213: -893038520196854800
+    second: forest_miniboss_walk_directions_102
+  - first:
+      213: 1742665772169856563
+    second: forest_miniboss_walk_directions_103
+  - first:
+      213: 2373716514157852641
+    second: forest_miniboss_walk_directions_104
+  - first:
+      213: -6943578289674604487
+    second: forest_miniboss_walk_directions_105
+  - first:
+      213: -3727523461527151659
+    second: forest_miniboss_walk_directions_106
+  - first:
+      213: -16124426071882866
+    second: forest_miniboss_walk_directions_107
+  - first:
+      213: -5842409113901187071
+    second: forest_miniboss_walk_directions_108
+  - first:
+      213: -746368746143090283
+    second: forest_miniboss_walk_directions_109
+  - first:
+      213: 7776844968445017634
+    second: forest_miniboss_walk_directions_110
+  - first:
+      213: -768403349531158475
+    second: forest_miniboss_walk_directions_111
+  - first:
+      213: -3485131999288573737
+    second: forest_miniboss_walk_directions_112
+  - first:
+      213: 9182230972348841848
+    second: forest_miniboss_walk_directions_113
+  - first:
+      213: -3161627504586792861
+    second: forest_miniboss_walk_directions_114
+  - first:
+      213: 5949404955318102214
+    second: forest_miniboss_walk_directions_115
+  - first:
+      213: 1109251752643463023
+    second: forest_miniboss_walk_directions_116
+  - first:
+      213: -1284677690205619904
+    second: forest_miniboss_walk_directions_117
+  - first:
+      213: -7461899461522005585
+    second: forest_miniboss_walk_directions_118
+  - first:
+      213: -5882775096731845193
+    second: forest_miniboss_walk_directions_119
+  - first:
+      213: -1964166389427370697
+    second: forest_miniboss_walk_directions_120
+  - first:
+      213: -9108298396959218462
+    second: forest_miniboss_walk_directions_121
+  - first:
+      213: -6027563570811901169
+    second: forest_miniboss_walk_directions_122
+  - first:
+      213: 8988053014235329745
+    second: forest_miniboss_walk_directions_123
+  - first:
+      213: -2295110316641334746
+    second: forest_miniboss_walk_directions_124
+  - first:
+      213: 5641180960886951629
+    second: forest_miniboss_walk_directions_125
+  - first:
+      213: 8895753035948072856
+    second: forest_miniboss_walk_directions_126
+  - first:
+      213: -5817240404016750144
+    second: forest_miniboss_walk_directions_127
+  - first:
+      213: 2210660041159058785
+    second: forest_miniboss_walk_directions_128
+  - first:
+      213: -7526798641768958578
+    second: forest_miniboss_walk_directions_129
+  - first:
+      213: -78969438145411623
+    second: forest_miniboss_walk_directions_130
+  - first:
+      213: 8870560121484616917
+    second: forest_miniboss_walk_directions_131
+  - first:
+      213: 4159774232955561388
+    second: forest_miniboss_walk_directions_132
+  - first:
+      213: -6525552566933912782
+    second: forest_miniboss_walk_directions_133
+  - first:
+      213: 1593753545732954610
+    second: forest_miniboss_walk_directions_134
+  - first:
+      213: -16461757176068052
+    second: forest_miniboss_walk_directions_135
+  - first:
+      213: 4242651980470409789
+    second: forest_miniboss_walk_directions_136
+  - first:
+      213: -2695656778244860260
+    second: forest_miniboss_walk_directions_137
+  - first:
+      213: -5459039283535386070
+    second: forest_miniboss_walk_directions_138
+  - first:
+      213: -2028226605669378888
+    second: forest_miniboss_walk_directions_139
+  - first:
+      213: -255982245916399206
+    second: forest_miniboss_walk_directions_140
+  - first:
+      213: -2997929007109805907
+    second: forest_miniboss_walk_directions_141
+  - first:
+      213: 5950787199546132401
+    second: forest_miniboss_walk_directions_142
+  - first:
+      213: 2357123170300061289
+    second: forest_miniboss_walk_directions_143
+  - first:
+      213: -1565933021531737365
+    second: forest_miniboss_walk_directions_144
+  - first:
+      213: -5433146171665352724
+    second: forest_miniboss_walk_directions_145
+  - first:
+      213: -6784302825728731964
+    second: forest_miniboss_walk_directions_146
+  - first:
+      213: -4754445350971709690
+    second: forest_miniboss_walk_directions_147
+  - first:
+      213: -5010014837779992758
+    second: forest_miniboss_walk_directions_148
+  - first:
+      213: -6192029689625364476
+    second: forest_miniboss_walk_directions_149
+  - first:
+      213: -7434734260335889072
+    second: forest_miniboss_walk_directions_150
+  - first:
+      213: -1411403872545857893
+    second: forest_miniboss_walk_directions_151
+  - first:
+      213: 8983356465679070937
+    second: forest_miniboss_walk_directions_152
+  - first:
+      213: 1209037858175168258
+    second: forest_miniboss_walk_directions_153
+  - first:
+      213: 6357686181152708895
+    second: forest_miniboss_walk_directions_154
+  - first:
+      213: -5630380968162014513
+    second: forest_miniboss_walk_directions_155
+  - first:
+      213: -595507137707514197
+    second: forest_miniboss_walk_directions_156
+  - first:
+      213: 6300012074426637328
+    second: forest_miniboss_walk_directions_157
+  - first:
+      213: -1745799794234940331
+    second: forest_miniboss_walk_directions_158
+  - first:
+      213: 4024945552964353123
+    second: forest_miniboss_walk_directions_159
+  - first:
+      213: 3034307950432442612
+    second: forest_miniboss_walk_directions_160
+  - first:
+      213: -6284470899801371555
+    second: forest_miniboss_walk_directions_161
+  - first:
+      213: -4502397649815540631
+    second: forest_miniboss_walk_directions_162
+  - first:
+      213: -8114195715179245833
+    second: forest_miniboss_walk_directions_163
+  - first:
+      213: 5109154006144996536
+    second: forest_miniboss_walk_directions_164
+  - first:
+      213: 2177887627147460523
+    second: forest_miniboss_walk_directions_165
+  - first:
+      213: -57296333669810147
+    second: forest_miniboss_walk_directions_166
+  - first:
+      213: -450329428305363414
+    second: forest_miniboss_walk_directions_167
+  - first:
+      213: -2726701029314382552
+    second: forest_miniboss_walk_directions_168
+  - first:
+      213: 3455741182344856701
+    second: forest_miniboss_walk_directions_169
+  - first:
+      213: 6385251193415557695
+    second: forest_miniboss_walk_directions_170
+  - first:
+      213: -8217701465739682336
+    second: forest_miniboss_walk_directions_171
+  - first:
+      213: -9005881371840440473
+    second: forest_miniboss_walk_directions_172
+  - first:
+      213: 8968451559350567175
+    second: forest_miniboss_walk_directions_173
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 299
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a41ef779813ef630800000000000000
+      internalID: 3962659188626035881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_1
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 667
+        width: 373
+        height: 580
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001a5f1e6cd1e8280800000000000000
+      internalID: -9039254662054305536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_2
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1231
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018c61a0731d5a5b0800000000000000
+      internalID: -5357646147364665328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_3
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 940
+        width: 286
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09c17fef7ba20160800000000000000
+      internalID: 6990338137598839054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_4
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 894
+        width: 318
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff774c75a89c3e740800000000000000
+      internalID: 5180205592421365759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_5
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1173
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3082188c7e17d20800000000000000
+      internalID: 3274653252421420009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_6
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1166
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703be98b863b56a20800000000000000
+      internalID: 3055045184596128519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_7
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1124
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712cacbab5b138a40800000000000000
+      internalID: 5369165261293928983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_8
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1096
+        width: 12
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9095d3e1f32390760800000000000000
+      internalID: 7424520707368638729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_9
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1112
+        width: 17
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc696efd88d87af0800000000000000
+      internalID: -398330462651978534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1107
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd6438f9fe211b20800000000000000
+      internalID: 3103313269380902334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_11
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1090
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b052e172baa981de0800000000000000
+      internalID: -1362168827393202933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_12
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1083
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191970c39303025d0800000000000000
+      internalID: -3089416321997762159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_13
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1078
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dae1810a4290010800000000000000
+      internalID: 1155495049415273759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_14
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1084
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accd6cac3fb776a90800000000000000
+      internalID: -7320746382258152246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_15
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1052
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5442b5a3f4bde1c60800000000000000
+      internalID: 7790905538725487685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_16
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1005
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c3610d89aac2370800000000000000
+      internalID: 8299195786639850507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_17
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 987
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0f362c3bae75e40800000000000000
+      internalID: 5645238715713581267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_18
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 960
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fd096cacf6f8a60800000000000000
+      internalID: 7678478806395445102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_19
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 934
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b85630ff24bd390800000000000000
+      internalID: -7792561067193431202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_20
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 949
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65597701baf496a0800000000000000
+      internalID: -6443249528618789525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 337
+        width: 294
+        height: 608
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8511de69f72016d0800000000000000
+      internalID: -3021871397706066548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_22
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 639
+        width: 234
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dfcde847411eba0800000000000000
+      internalID: -6061541132618367607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_23
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 631
+        width: 280
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e2d3b64725e8a20800000000000000
+      internalID: 3066479056254742105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_24
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 932
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00977a3b242c56e0800000000000000
+      internalID: -1847561979045638129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_25
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 531
+        width: 307
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7bdc5ead1242ca0800000000000000
+      internalID: -6042667575982311447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_26
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 906
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5173eadd521231de0800000000000000
+      internalID: -1363709815646439659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_27
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 906
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75db055dc1224b80800000000000000
+      internalID: -8412123988195814017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_28
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 903
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc77d76dc03472b0800000000000000
+      internalID: -5587787578891338552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_29
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 908
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5c90b45feb515a0800000000000000
+      internalID: -6551120122205321814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_30
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 857
+        width: 21
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1f7aea07f519ca0800000000000000
+      internalID: -6011919089991683611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_31
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 873
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338265f0160d6a7d0800000000000000
+      internalID: -2907407394133366733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_32
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 898
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9558708d5a824f460800000000000000
+      internalID: 7274483990869280089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_33
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 890
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c08bc021ecddb50800000000000000
+      internalID: 6619673604222618775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_34
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 894
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67529c2e77297a80800000000000000
+      internalID: -8468694201426356371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_35
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 876
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f79d6c7097f43b0800000000000000
+      internalID: -5526065143452434667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_36
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 873
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce60e91d4090f2e0800000000000000
+      internalID: -2094015165906260275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_37
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 871
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19404f88cc9223d20800000000000000
+      internalID: 3256711438990050449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_38
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 877
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3998654081db770800000000000000
+      internalID: 8628078868022530982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_39
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 863
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf14d8e722ba3f120800000000000000
+      internalID: 2446487187232735739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_40
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 791
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec054f911e22cb330800000000000000
+      internalID: 3727892941754355918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_41
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 799
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c353705e56c406140800000000000000
+      internalID: 4710849210747401532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_42
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 774
+        width: 63
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bd898af2ed7e8f0800000000000000
+      internalID: -511195736409842914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_43
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 804
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9f6b951fdae1e40800000000000000
+      internalID: 5629127836363586017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_44
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 799
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cd51b7923dacff0800000000000000
+      internalID: -14967473630225275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_45
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 796
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c7f484b7b470b90800000000000000
+      internalID: -7275763680127517654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_46
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 775
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65706d3cde6eeb2f0800000000000000
+      internalID: -955072162088745130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_47
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 758
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8409cce31a81b510800000000000000
+      internalID: 1563182363855881356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_48
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 776
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3440af70f0dd5a50800000000000000
+      internalID: 6511590367599543355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_49
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 762
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7e9f450805621c0800000000000000
+      internalID: -4528843863162755139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_50
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 756
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6f805ba403f5730800000000000000
+      internalID: 3989960892296525559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_51
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 742
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3025d73a9a1ce3200800000000000000
+      internalID: 161779570968449539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_52
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 704
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2330489ccd35d56b0800000000000000
+      internalID: -5305992578233793742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_53
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 728
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4bdb9e1c78b0ff0800000000000000
+      internalID: -68812102374148949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_54
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 697
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fa83a0baff760d0800000000000000
+      internalID: -3429491481143365858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_55
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 687
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531f2cc66b5b95220800000000000000
+      internalID: 2475209265330188597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_56
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 687
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c569360283ab3210800000000000000
+      internalID: 1313823495154132424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_57
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 699
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156ea3cac0d9f2980800000000000000
+      internalID: -8561451688853313967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_58
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 673
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6619e473d83894cd0800000000000000
+      internalID: -2573381069524004506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_59
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 635
+        width: 32
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5192107deb6c08d80800000000000000
+      internalID: -8250375994389485291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_60
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 687
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9137918a8cdd09d0800000000000000
+      internalID: -2806344505344183909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_61
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 679
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2f21b666ef3ad90800000000000000
+      internalID: -7087541672714505523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_62
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 665
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563c13ace5a675d60800000000000000
+      internalID: 7878883028459701093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_63
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 663
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6229d6a4fb9011ad0800000000000000
+      internalID: -2733392781645082074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_64
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 669
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6e09235daf1aeb0800000000000000
+      internalID: -4710207941669493029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_65
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 659
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbcbfd84c39a2430800000000000000
+      internalID: 3758979311399062491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_66
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 673
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d83340092d1ab30800000000000000
+      internalID: 4296947035475774776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_67
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 666
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccea308742ff03e60800000000000000
+      internalID: 7940126675151597260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_68
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 674
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b4d95ac14bd6830800000000000000
+      internalID: 4066104073716059000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_69
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 661
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bdf0dc369c35200800000000000000
+      internalID: 167699041622154013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_70
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 645
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523cc1a22ea049760800000000000000
+      internalID: 7463602448945169189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_71
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 645
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978d19e9fe11f3a10800000000000000
+      internalID: 1891250089374111865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_72
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 622
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0cf6d475de307f0800000000000000
+      internalID: -647412962194112331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_73
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 630
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1026686533ab660800000000000000
+      internalID: 7402285384251605480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_74
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 612
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2024be811bada5510800000000000000
+      internalID: 1538782676862583298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_75
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 315
+        width: 343
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04d1f3c9de7091a0800000000000000
+      internalID: -6804799563196410869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_76
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 639
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7ff1318d9699b50800000000000000
+      internalID: 6600423105642887099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_77
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 629
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd141b35fa5c5360800000000000000
+      internalID: 7159697516916907457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_78
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 323
+        width: 308
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce575807a79228d30800000000000000
+      internalID: 4432150589136532972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_79
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 586
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aca207433cc49f70800000000000000
+      internalID: 9193197259976780969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_80
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 558
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf748943abee05990800000000000000
+      internalID: -7399151704256002053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_81
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 608
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999259050583d2700800000000000000
+      internalID: 517131449817967001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_82
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 617
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691fed32354e6ac70800000000000000
+      internalID: 8982117552572264854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_83
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 339
+        width: 312
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c010625a9938cd0800000000000000
+      internalID: -2557031228830053270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_84
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 606
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab7df2f966588f00800000000000000
+      internalID: 1119239520449821603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_85
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 606
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de45ab3738cdaeb0800000000000000
+      internalID: -4706885895982854444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_86
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 594
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2976a1e59afa2660800000000000000
+      internalID: 7361972062533351722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_87
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 576
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55644d7a2bbdfab40800000000000000
+      internalID: 5453819234135328341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_88
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 588
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d078404f07727c010800000000000000
+      internalID: 1208978391056025357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_89
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 598
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eeeeb01cccadef0800000000000000
+      internalID: -82528513651970456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_90
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 521
+        width: 23
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d741c69eb92a7c40800000000000000
+      internalID: 5510762992590997460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_91
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 566
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c43d2ff5203c5000800000000000000
+      internalID: 25948637610456258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_92
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 568
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec38724de3ed85c90800000000000000
+      internalID: -7180745244413557810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_93
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 547
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0496fb6295f9f8ea0800000000000000
+      internalID: -5868296584189482688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_94
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 537
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8563b45f094e970800000000000000
+      internalID: 8783304556482549923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_95
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 531
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c102119669bb6af0800000000000000
+      internalID: -402023891547848254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_96
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 533
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371b9dc6c5957a930800000000000000
+      internalID: 4154387434770641267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_97
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 523
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b648b6b9a61996f20800000000000000
+      internalID: 3416421679397307499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_98
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 536
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0d36306d2a5fe00800000000000000
+      internalID: 1077946725888676084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_99
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 541
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730ea20f181b273f0800000000000000
+      internalID: -904465403509809097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_100
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 525
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c3fe617e51ebe80800000000000000
+      internalID: -8161061392482354023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_101
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 485
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7450b890dc22a7e0800000000000000
+      internalID: -1755791630294559617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_102
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 507
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb0de8823a4b93f0800000000000000
+      internalID: -893038520196854800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_103
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 509
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3368a6869413f2810800000000000000
+      internalID: 1742665772169856563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_104
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 485
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e77bd7d79221f020800000000000000
+      internalID: 2373716514157852641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 460
+        width: 5
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930b4dd855473af90800000000000000
+      internalID: -6943578289674604487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_106
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 475
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db5db7392d254cc0800000000000000
+      internalID: -3727523461527151659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_107
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 480
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8347cf7be6b6cff0800000000000000
+      internalID: -16124426071882866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_108
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 416
+        width: 30
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1004a658dd79beea0800000000000000
+      internalID: -5842409113901187071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_109
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 469
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599ffae649d54a5f0800000000000000
+      internalID: -746368746143090283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_110
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 458
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ef2799b47eceb60800000000000000
+      internalID: 7776844968445017634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_111
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 481
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53899fa89351655f0800000000000000
+      internalID: -768403349531158475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_112
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 469
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0ce0369e252afc0800000000000000
+      internalID: -3485131999288573737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_113
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 442
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f31787b66dd6f70800000000000000
+      internalID: 9182230972348841848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_114
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 459
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360effc1984af14d0800000000000000
+      internalID: -3161627504586792861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_115
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 469
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c82faa1948809250800000000000000
+      internalID: 5949404955318102214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_116
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 442
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f670bca879ad46f00800000000000000
+      internalID: 1109251752643463023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_117
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 422
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049bc608278eb2ee0800000000000000
+      internalID: -1284677690205619904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_118
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 403
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa16d4e79f1027890800000000000000
+      internalID: -7461899461522005585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_119
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 339
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdb8c1c73f2c5ea0800000000000000
+      internalID: -5882775096731845193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_120
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 388
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7358b6e4311edb4e0800000000000000
+      internalID: -1964166389427370697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_121
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 395
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e46cf4add2d89180800000000000000
+      internalID: -9108298396959218462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_122
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 382
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0beba42edac95ca0800000000000000
+      internalID: -6027563570811901169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_123
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 392
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d430ef789afbbc70800000000000000
+      internalID: 8988053014235329745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_124
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 378
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a4248b3512620e0800000000000000
+      internalID: -2295110316641334746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_125
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 379
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce0d571230894e40800000000000000
+      internalID: 5641180960886951629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_126
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 363
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f99452140147b70800000000000000
+      internalID: 8895753035948072856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_127
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 371
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c128817ca2054fa0800000000000000
+      internalID: -5817240404016750144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_128
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 360
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165af684897ddae10800000000000000
+      internalID: 2210660041159058785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_129
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 335
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85f77593807b8790800000000000000
+      internalID: -7526798641768958578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_130
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 366
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d50b33e6b177eef0800000000000000
+      internalID: -78969438145411623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_131
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 357
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d426d7ae6f8a1b70800000000000000
+      internalID: 8870560121484616917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_132
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 352
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5a32d10ac7ab930800000000000000
+      internalID: 4159774232955561388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_133
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 318
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23304c4a3849075a0800000000000000
+      internalID: -6525552566933912782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_134
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 0
+        width: 333
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f99ee0e7662e1610800000000000000
+      internalID: 1593753545732954610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_135
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 331
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28442b7e1485cff0800000000000000
+      internalID: -16461757176068052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_136
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 336
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3adb896f7de0ea30800000000000000
+      internalID: 4242651980470409789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_137
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 341
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c965750417a179ad0800000000000000
+      internalID: -2695656778244860260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_138
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 339
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a68f1e1b89d34b0800000000000000
+      internalID: -5459039283535386070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_139
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 0
+        width: 305
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4941de5aa4ad3e0800000000000000
+      internalID: -2028226605669378888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_140
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 293
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99a85be081927cf0800000000000000
+      internalID: -255982245916399206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_141
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 319
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da86165a3773566d0800000000000000
+      internalID: -2997929007109805907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_142
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 303
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b783eaed61759250800000000000000
+      internalID: 5950787199546132401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_143
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 298
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966e399e80f26b020800000000000000
+      internalID: 2357123170300061289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_144
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 276
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2fb8da630b44ae0800000000000000
+      internalID: -1565933021531737365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_145
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 301
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7fc19c7569994b0800000000000000
+      internalID: -5433146171665352724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_146
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 280
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c492c7568059d1a0800000000000000
+      internalID: -6784302825728731964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_147
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 236
+        width: 7
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607e257b421d40eb0800000000000000
+      internalID: -4754445350971709690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_148
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 250
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fefaa9c0ad87ab0800000000000000
+      internalID: -5010014837779992758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_149
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 234
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4083537ddcd711aa0800000000000000
+      internalID: -6192029689625364476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_150
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 262
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055b045c49482d890800000000000000
+      internalID: -7434734260335889072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_151
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 238
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e1b46e7afa96ce0800000000000000
+      internalID: -1411403872545857893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_152
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 258
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d672831c1b4bac70800000000000000
+      internalID: 8983356465679070937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_153
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 238
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fa788b68d57c010800000000000000
+      internalID: 1209037858175168258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_154
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 218
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f195405b5e90b3850800000000000000
+      internalID: 6357686181152708895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_155
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 209
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca459a275edcd1b0800000000000000
+      internalID: -5630380968162014513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_156
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 213
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6ebb3d9655cb7f0800000000000000
+      internalID: -595507137707514197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_157
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 183
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c1fd05a932e6750800000000000000
+      internalID: 6300012074426637328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_158
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 168
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5542da7365ca5c7e0800000000000000
+      internalID: -1745799794234940331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_159
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 145
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c7ab4c7aa7bd730800000000000000
+      internalID: 4024945552964353123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_160
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 145
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f85ba421070c1a20800000000000000
+      internalID: 3034307950432442612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_161
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 145
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c4f00630319c8a0800000000000000
+      internalID: -6284470899801371555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_162
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 96
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ce03531354481c0800000000000000
+      internalID: -4502397649815540631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_163
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 107
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe8eb6ecf5946f80800000000000000
+      internalID: -8114195715179245833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_164
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 100
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b45907cf7c57e640800000000000000
+      internalID: 5109154006144996536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_165
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 52
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafb7d80249693e10800000000000000
+      internalID: 2177887627147460523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_166
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 64
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10cda0c941743ff0800000000000000
+      internalID: -57296333669810147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_167
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 33
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e34f955cb10c9f0800000000000000
+      internalID: -450329428305363414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_168
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 39
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825360b4cdfc82ad0800000000000000
+      internalID: -2726701029314382552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_169
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d748a59cb4245ff20800000000000000
+      internalID: 3455741182344856701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_170
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f326c214128fc9850800000000000000
+      internalID: 6385251193415557695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_171
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 11
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed11606e0cd4fd80800000000000000
+      internalID: -8217701465739682336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_172
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76794268b9ea40380800000000000000
+      internalID: -9005881371840440473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forest_miniboss_walk_directions_173
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 0
+        width: 36
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70183642d27567c70800000000000000
+      internalID: 8968451559350567175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      forest_miniboss_walk_directions_0: 3962659188626035881
+      forest_miniboss_walk_directions_1: -9039254662054305536
+      forest_miniboss_walk_directions_10: 3103313269380902334
+      forest_miniboss_walk_directions_100: -8161061392482354023
+      forest_miniboss_walk_directions_101: -1755791630294559617
+      forest_miniboss_walk_directions_102: -893038520196854800
+      forest_miniboss_walk_directions_103: 1742665772169856563
+      forest_miniboss_walk_directions_104: 2373716514157852641
+      forest_miniboss_walk_directions_105: -6943578289674604487
+      forest_miniboss_walk_directions_106: -3727523461527151659
+      forest_miniboss_walk_directions_107: -16124426071882866
+      forest_miniboss_walk_directions_108: -5842409113901187071
+      forest_miniboss_walk_directions_109: -746368746143090283
+      forest_miniboss_walk_directions_11: -1362168827393202933
+      forest_miniboss_walk_directions_110: 7776844968445017634
+      forest_miniboss_walk_directions_111: -768403349531158475
+      forest_miniboss_walk_directions_112: -3485131999288573737
+      forest_miniboss_walk_directions_113: 9182230972348841848
+      forest_miniboss_walk_directions_114: -3161627504586792861
+      forest_miniboss_walk_directions_115: 5949404955318102214
+      forest_miniboss_walk_directions_116: 1109251752643463023
+      forest_miniboss_walk_directions_117: -1284677690205619904
+      forest_miniboss_walk_directions_118: -7461899461522005585
+      forest_miniboss_walk_directions_119: -5882775096731845193
+      forest_miniboss_walk_directions_12: -3089416321997762159
+      forest_miniboss_walk_directions_120: -1964166389427370697
+      forest_miniboss_walk_directions_121: -9108298396959218462
+      forest_miniboss_walk_directions_122: -6027563570811901169
+      forest_miniboss_walk_directions_123: 8988053014235329745
+      forest_miniboss_walk_directions_124: -2295110316641334746
+      forest_miniboss_walk_directions_125: 5641180960886951629
+      forest_miniboss_walk_directions_126: 8895753035948072856
+      forest_miniboss_walk_directions_127: -5817240404016750144
+      forest_miniboss_walk_directions_128: 2210660041159058785
+      forest_miniboss_walk_directions_129: -7526798641768958578
+      forest_miniboss_walk_directions_13: 1155495049415273759
+      forest_miniboss_walk_directions_130: -78969438145411623
+      forest_miniboss_walk_directions_131: 8870560121484616917
+      forest_miniboss_walk_directions_132: 4159774232955561388
+      forest_miniboss_walk_directions_133: -6525552566933912782
+      forest_miniboss_walk_directions_134: 1593753545732954610
+      forest_miniboss_walk_directions_135: -16461757176068052
+      forest_miniboss_walk_directions_136: 4242651980470409789
+      forest_miniboss_walk_directions_137: -2695656778244860260
+      forest_miniboss_walk_directions_138: -5459039283535386070
+      forest_miniboss_walk_directions_139: -2028226605669378888
+      forest_miniboss_walk_directions_14: -7320746382258152246
+      forest_miniboss_walk_directions_140: -255982245916399206
+      forest_miniboss_walk_directions_141: -2997929007109805907
+      forest_miniboss_walk_directions_142: 5950787199546132401
+      forest_miniboss_walk_directions_143: 2357123170300061289
+      forest_miniboss_walk_directions_144: -1565933021531737365
+      forest_miniboss_walk_directions_145: -5433146171665352724
+      forest_miniboss_walk_directions_146: -6784302825728731964
+      forest_miniboss_walk_directions_147: -4754445350971709690
+      forest_miniboss_walk_directions_148: -5010014837779992758
+      forest_miniboss_walk_directions_149: -6192029689625364476
+      forest_miniboss_walk_directions_15: 7790905538725487685
+      forest_miniboss_walk_directions_150: -7434734260335889072
+      forest_miniboss_walk_directions_151: -1411403872545857893
+      forest_miniboss_walk_directions_152: 8983356465679070937
+      forest_miniboss_walk_directions_153: 1209037858175168258
+      forest_miniboss_walk_directions_154: 6357686181152708895
+      forest_miniboss_walk_directions_155: -5630380968162014513
+      forest_miniboss_walk_directions_156: -595507137707514197
+      forest_miniboss_walk_directions_157: 6300012074426637328
+      forest_miniboss_walk_directions_158: -1745799794234940331
+      forest_miniboss_walk_directions_159: 4024945552964353123
+      forest_miniboss_walk_directions_16: 8299195786639850507
+      forest_miniboss_walk_directions_160: 3034307950432442612
+      forest_miniboss_walk_directions_161: -6284470899801371555
+      forest_miniboss_walk_directions_162: -4502397649815540631
+      forest_miniboss_walk_directions_163: -8114195715179245833
+      forest_miniboss_walk_directions_164: 5109154006144996536
+      forest_miniboss_walk_directions_165: 2177887627147460523
+      forest_miniboss_walk_directions_166: -57296333669810147
+      forest_miniboss_walk_directions_167: -450329428305363414
+      forest_miniboss_walk_directions_168: -2726701029314382552
+      forest_miniboss_walk_directions_169: 3455741182344856701
+      forest_miniboss_walk_directions_17: 5645238715713581267
+      forest_miniboss_walk_directions_170: 6385251193415557695
+      forest_miniboss_walk_directions_171: -8217701465739682336
+      forest_miniboss_walk_directions_172: -9005881371840440473
+      forest_miniboss_walk_directions_173: 8968451559350567175
+      forest_miniboss_walk_directions_18: 7678478806395445102
+      forest_miniboss_walk_directions_19: -7792561067193431202
+      forest_miniboss_walk_directions_2: -5357646147364665328
+      forest_miniboss_walk_directions_20: -6443249528618789525
+      forest_miniboss_walk_directions_21: -3021871397706066548
+      forest_miniboss_walk_directions_22: -6061541132618367607
+      forest_miniboss_walk_directions_23: 3066479056254742105
+      forest_miniboss_walk_directions_24: -1847561979045638129
+      forest_miniboss_walk_directions_25: -6042667575982311447
+      forest_miniboss_walk_directions_26: -1363709815646439659
+      forest_miniboss_walk_directions_27: -8412123988195814017
+      forest_miniboss_walk_directions_28: -5587787578891338552
+      forest_miniboss_walk_directions_29: -6551120122205321814
+      forest_miniboss_walk_directions_3: 6990338137598839054
+      forest_miniboss_walk_directions_30: -6011919089991683611
+      forest_miniboss_walk_directions_31: -2907407394133366733
+      forest_miniboss_walk_directions_32: 7274483990869280089
+      forest_miniboss_walk_directions_33: 6619673604222618775
+      forest_miniboss_walk_directions_34: -8468694201426356371
+      forest_miniboss_walk_directions_35: -5526065143452434667
+      forest_miniboss_walk_directions_36: -2094015165906260275
+      forest_miniboss_walk_directions_37: 3256711438990050449
+      forest_miniboss_walk_directions_38: 8628078868022530982
+      forest_miniboss_walk_directions_39: 2446487187232735739
+      forest_miniboss_walk_directions_4: 5180205592421365759
+      forest_miniboss_walk_directions_40: 3727892941754355918
+      forest_miniboss_walk_directions_41: 4710849210747401532
+      forest_miniboss_walk_directions_42: -511195736409842914
+      forest_miniboss_walk_directions_43: 5629127836363586017
+      forest_miniboss_walk_directions_44: -14967473630225275
+      forest_miniboss_walk_directions_45: -7275763680127517654
+      forest_miniboss_walk_directions_46: -955072162088745130
+      forest_miniboss_walk_directions_47: 1563182363855881356
+      forest_miniboss_walk_directions_48: 6511590367599543355
+      forest_miniboss_walk_directions_49: -4528843863162755139
+      forest_miniboss_walk_directions_5: 3274653252421420009
+      forest_miniboss_walk_directions_50: 3989960892296525559
+      forest_miniboss_walk_directions_51: 161779570968449539
+      forest_miniboss_walk_directions_52: -5305992578233793742
+      forest_miniboss_walk_directions_53: -68812102374148949
+      forest_miniboss_walk_directions_54: -3429491481143365858
+      forest_miniboss_walk_directions_55: 2475209265330188597
+      forest_miniboss_walk_directions_56: 1313823495154132424
+      forest_miniboss_walk_directions_57: -8561451688853313967
+      forest_miniboss_walk_directions_58: -2573381069524004506
+      forest_miniboss_walk_directions_59: -8250375994389485291
+      forest_miniboss_walk_directions_6: 3055045184596128519
+      forest_miniboss_walk_directions_60: -2806344505344183909
+      forest_miniboss_walk_directions_61: -7087541672714505523
+      forest_miniboss_walk_directions_62: 7878883028459701093
+      forest_miniboss_walk_directions_63: -2733392781645082074
+      forest_miniboss_walk_directions_64: -4710207941669493029
+      forest_miniboss_walk_directions_65: 3758979311399062491
+      forest_miniboss_walk_directions_66: 4296947035475774776
+      forest_miniboss_walk_directions_67: 7940126675151597260
+      forest_miniboss_walk_directions_68: 4066104073716059000
+      forest_miniboss_walk_directions_69: 167699041622154013
+      forest_miniboss_walk_directions_7: 5369165261293928983
+      forest_miniboss_walk_directions_70: 7463602448945169189
+      forest_miniboss_walk_directions_71: 1891250089374111865
+      forest_miniboss_walk_directions_72: -647412962194112331
+      forest_miniboss_walk_directions_73: 7402285384251605480
+      forest_miniboss_walk_directions_74: 1538782676862583298
+      forest_miniboss_walk_directions_75: -6804799563196410869
+      forest_miniboss_walk_directions_76: 6600423105642887099
+      forest_miniboss_walk_directions_77: 7159697516916907457
+      forest_miniboss_walk_directions_78: 4432150589136532972
+      forest_miniboss_walk_directions_79: 9193197259976780969
+      forest_miniboss_walk_directions_8: 7424520707368638729
+      forest_miniboss_walk_directions_80: -7399151704256002053
+      forest_miniboss_walk_directions_81: 517131449817967001
+      forest_miniboss_walk_directions_82: 8982117552572264854
+      forest_miniboss_walk_directions_83: -2557031228830053270
+      forest_miniboss_walk_directions_84: 1119239520449821603
+      forest_miniboss_walk_directions_85: -4706885895982854444
+      forest_miniboss_walk_directions_86: 7361972062533351722
+      forest_miniboss_walk_directions_87: 5453819234135328341
+      forest_miniboss_walk_directions_88: 1208978391056025357
+      forest_miniboss_walk_directions_89: -82528513651970456
+      forest_miniboss_walk_directions_9: -398330462651978534
+      forest_miniboss_walk_directions_90: 5510762992590997460
+      forest_miniboss_walk_directions_91: 25948637610456258
+      forest_miniboss_walk_directions_92: -7180745244413557810
+      forest_miniboss_walk_directions_93: -5868296584189482688
+      forest_miniboss_walk_directions_94: 8783304556482549923
+      forest_miniboss_walk_directions_95: -402023891547848254
+      forest_miniboss_walk_directions_96: 4154387434770641267
+      forest_miniboss_walk_directions_97: 3416421679397307499
+      forest_miniboss_walk_directions_98: 1077946725888676084
+      forest_miniboss_walk_directions_99: -904465403509809097
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
