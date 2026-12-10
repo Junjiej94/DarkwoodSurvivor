@@ -135,7 +135,7 @@ public partial class ForestGame
             GUI.Label(new Rect(width - 160, 49, 150, 24), "F8  Developer tools");
             return;
         }
-        Rect panel = new Rect(width - 270, 82, 258, 235);
+        Rect panel = new Rect(width - 270, 82, 258, 273);
         GUI.Box(panel, "Developer tools · F8 to close");
         bool enabled = GUI.enabled;
         GUI.enabled = enabled && DeveloperCanAct && room < 3;
@@ -152,9 +152,16 @@ public partial class ForestGame
         developerEditingWave = GUI.GetNameOfFocusedControl() == "DeveloperWaveInput";
         if (GUI.Button(new Rect(panel.x + 10, panel.y + 128, 238, 28), "Set wave number"))
             DeveloperSetWave();
+        if (GUI.Button(new Rect(panel.x + 10, panel.y + 162, 238, 28), "+100 Gold"))
+        {
+            gold = (int)System.Math.Min(int.MaxValue, (long)gold + 100);
+            developerStatus = $"Gold: {gold}";
+            GUI.FocusControl(null);
+            developerEditingWave = false;
+        }
         GUI.enabled = enabled;
-        GUI.Label(new Rect(panel.x + 10, panel.y + 159, 238, 22), "Editing pauses gameplay. Apply to resume.");
-        GUI.Label(new Rect(panel.x + 10, panel.y + 184, 238, 48), developerStatus,
+        GUI.Label(new Rect(panel.x + 10, panel.y + 197, 238, 22), "Editing pauses gameplay. Apply to resume.");
+        GUI.Label(new Rect(panel.x + 10, panel.y + 222, 238, 48), developerStatus,
             new GUIStyle(GUI.skin.label) { wordWrap = true });
     }
 }
