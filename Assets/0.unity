@@ -267,12 +267,19 @@ MonoBehaviour:
   - 1
   - 2.5
   - 4
-  aggro: 5
-  dropAggro: 10
+  aggro: 10
+  dropAggro: 15
   pathRefreshSeconds: 0.75
   pathSearchBudget: 6000
+  healFivePrice: 10
+  healTenPrice: 18
+  fullHealPrice: 25
+  damageUpgradePrice: 20
+  shieldUpgradePrice: 20
+  firstLevelXp: 20
+  xpGrowth: 1.35
   stageSeconds: 60
-  firstStageEnemies: 8
+  firstStageEnemies: 10
   extraEnemiesPerStage: 4
   stageSpawnMinDistance: 8
   stageSpawnMaxDistance: 14
