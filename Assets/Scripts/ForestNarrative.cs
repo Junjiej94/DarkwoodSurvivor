@@ -29,7 +29,7 @@ public partial class ForestGame
 
     string NarrativeHint => narrative == NarrativeState.StartMenu ? "" : narrative == NarrativeState.Prologue
         ? "The story continues automatically · Space to skip"
-        : "Press Space or Enter to continue";
+        : "Click Continue or press Space/Enter";
 
     void ResetNarrative()
     {
@@ -64,19 +64,23 @@ public partial class ForestGame
             return;
         }
 
-        if (!continuePressed && Time.unscaledTime < narrativeNext) return;
+        if (!continuePressed) return;
+        ContinueBossEpilogue();
+    }
+
+    void ContinueBossEpilogue()
+    {
         if (narrative == NarrativeState.ForestVictory)
         {
             portal = DrawSprite("Exit", ringSprite, Color.white, Point(bossTile), 2, 1);
             portal.color = new Color(.4f, .8f, 1);
         }
-        else won = true;
+        else if (narrative == NarrativeState.CaveVictory) won = true;
         narrative = NarrativeState.None;
     }
 
     void BeginBossEpilogue()
     {
         narrative = InCave ? NarrativeState.CaveVictory : NarrativeState.ForestVictory;
-        narrativeNext = Time.unscaledTime + 4.5f;
     }
 }

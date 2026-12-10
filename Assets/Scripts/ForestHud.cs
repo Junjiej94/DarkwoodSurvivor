@@ -217,7 +217,16 @@ public partial class ForestGame
         {
             if (GUI.Button(new Rect(panel.center.x - 88, panel.yMax - 60, 176, 34), "Start Journey")) StartJourney();
         }
-        else GUI.Label(new Rect(panel.x + 24, panel.yMax - 42, panel.width - 48, 22), NarrativeHint, narrativeHintStyle);
+        else if (narrative == NarrativeState.Prologue)
+        {
+            GUI.Label(new Rect(panel.x + 24, panel.yMax - 42, panel.width - 48, 22), NarrativeHint, narrativeHintStyle);
+        }
+        else
+        {
+            GUI.Label(new Rect(panel.x + 24, panel.yMax - 78, panel.width - 48, 22), NarrativeHint, narrativeHintStyle);
+            if (GUI.Button(new Rect(panel.center.x - 66, panel.yMax - 48, 132, 30), "Continue"))
+                ContinueBossEpilogue();
+        }
     }
 
     void EnsureNarrativeStyles()
