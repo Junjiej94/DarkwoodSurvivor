@@ -215,7 +215,11 @@ public partial class ForestGame
         GUI.Label(new Rect(panel.x + 48, panel.y + 86, panel.width - 96, 108), NarrativeBody, narrativeBodyStyle);
         if (narrative == NarrativeState.StartMenu)
         {
-            if (GUI.Button(new Rect(panel.center.x - 88, panel.yMax - 60, 176, 34), "Start Journey")) StartJourney();
+            if (GUI.Button(new Rect(panel.center.x - 88, panel.yMax - 60, 176, 34), "Start Journey"))
+            {
+                PlaySfx(selectSfx);
+                StartJourney();
+            }
         }
         else if (narrative == NarrativeState.Prologue)
         {

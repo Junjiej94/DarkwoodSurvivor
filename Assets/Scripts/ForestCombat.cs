@@ -145,6 +145,7 @@ public partial class ForestGame
         else if (!InCave && enemy.kind == 1)
         {
             // The mushroom archer fires the same directional arrow as the player bow.
+            PlaySfx(enemyShootSfx);
             projectile = ProjectileSprite("Projectiles/bow_arrow", ref bowArrow);
             projectileSize = .8f;
             rotateWithDirection = true;
