@@ -18,12 +18,14 @@ public partial class ForestGame
         if (NarrativeActive)
         {
             DrawNarrative(width, height);
+            DrawRunTimes();
             return;
         }
         bool hudEnabled = GUI.enabled;
         GUI.enabled = hudEnabled && !shopOpen;
         DrawEnemyHealthBars(width, height, scale);
         DrawStats(width);
+        DrawRunTimes();
         DrawHotbar(width, height);
         if (!choosing && !dead && !won && !paused)
         {

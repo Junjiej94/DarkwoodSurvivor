@@ -171,6 +171,7 @@ public partial class ForestGame : MonoBehaviour
     {
         shopOpen = false;
         baseDamageBonus = 0;
+        ResetRunClock();
         room = 1;
         hp = maxHp = 20;
         shield = maxShield = 10;
@@ -226,6 +227,7 @@ public partial class ForestGame : MonoBehaviour
         if (choosing) return;
 
         float dt = Mathf.Min(Time.deltaTime, .05f);
+        if (!runClockFinished) runElapsed += Time.deltaTime;
         time += dt;
         TickStages(Time.deltaTime);
         if (Input.GetKeyDown(KeyCode.Tab)) tooltip = tooltip == 4 ? -1 : tooltip + 1;

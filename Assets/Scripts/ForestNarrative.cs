@@ -81,6 +81,7 @@ public partial class ForestGame
 
     void BeginBossEpilogue()
     {
+        if (InCave) FinishRunClock();
         narrative = InCave ? NarrativeState.CaveVictory : NarrativeState.ForestVictory;
     }
 }
