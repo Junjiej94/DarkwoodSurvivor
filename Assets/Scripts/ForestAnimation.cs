@@ -31,7 +31,7 @@ public partial class ForestGame
     readonly Vector2[][] enemyAttackScales = new Vector2[EnemyAttackSheetPaths.Length][];
     readonly Sprite[][] enemyWalkFrames = new Sprite[EnemyWalkSheetPaths.Length][];
     readonly Vector2[][] enemyWalkScales = new Vector2[EnemyWalkSheetPaths.Length][];
-    public bool AnimationPaused => paused || choosing || won;
+    public bool AnimationPaused => paused || choosing || won || shopOpen;
 
     void LoadEnemyAttackAnimations()
     {

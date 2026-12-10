@@ -92,7 +92,8 @@ public partial class ForestGame : MonoBehaviour
     Chest opening;
     Transform visuals;
     AudioSource sfxSource, musicSource;
-    double Needed => Math.Round(10 * Math.Exp(level), MidpointRounding.AwayFromZero) * 5;
+    double Needed => Math.Max(5, Math.Round(Math.Max(5, firstLevelXp) *
+        Math.Pow(Math.Max(1, xpGrowth), level - 1) / 5, MidpointRounding.AwayFromZero) * 5);
 
     void Awake()
     {
@@ -168,6 +169,8 @@ public partial class ForestGame : MonoBehaviour
 
     void Restart()
     {
+        shopOpen = false;
+        baseDamageBonus = 0;
         room = 1;
         hp = maxHp = 20;
         shield = maxShield = 10;
@@ -199,6 +202,7 @@ public partial class ForestGame : MonoBehaviour
             TickNarrative();
             return;
         }
+        if (HandleShopInput()) return;
         if (HandleDeveloperInput()) return;
         if (dead || won)
         {
@@ -299,22 +303,22 @@ public partial class ForestGame : MonoBehaviour
         {
             PlaySfx(swingWeaponSfx);
             if (target != null && Vector2.Distance(position, target.point) <= weapon.bulletRange)
-                DamageEnemy(target, weapon.damage);
+                DamageEnemy(target, weapon.damage + baseDamageBonus);
             SpawnShot(position, direction, 0, .65f, true, new Color(1, .95f, .65f), visible: false);
         }
         else if (slots[selected] == 1)
         {
             PlaySfx(swingWeaponSfx);
-            SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.white, false,
+            SpawnShot(position, direction, weapon.damage + baseDamageBonus, weapon.bulletRange, true, Color.white, false,
                 ProjectileSprite("Projectiles/staff_magic_orb", ref staffMagicOrb), .35f);
         }
         else if (slots[selected] == 2)
         {
             PlaySfx(playerShootSfx);
-            SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.white, false,
+            SpawnShot(position, direction, weapon.damage + baseDamageBonus, weapon.bulletRange, true, Color.white, false,
                 ProjectileSprite("Projectiles/bow_arrow", ref bowArrow), .8f, true);
         }
-        else SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.yellow);
+        else SpawnShot(position, direction, weapon.damage + baseDamageBonus, weapon.bulletRange, true, Color.yellow);
     }
 
     void Cast()

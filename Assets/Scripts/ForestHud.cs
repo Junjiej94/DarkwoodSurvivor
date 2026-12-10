@@ -20,6 +20,8 @@ public partial class ForestGame
             DrawNarrative(width, height);
             return;
         }
+        bool hudEnabled = GUI.enabled;
+        GUI.enabled = hudEnabled && !shopOpen;
         DrawEnemyHealthBars(width, height, scale);
         DrawStats(width);
         DrawHotbar(width, height);
@@ -33,7 +35,9 @@ public partial class ForestGame
             if (status.Length > 0) CenterLabel(new Rect(width / 2 - 200, height - 118, 400, 24), status);
         }
         if (choosing || paused || dead || won) DrawOverlay(width, height);
-        DrawDeveloperPanel(width);
+        if (!shopOpen) DrawDeveloperPanel(width);
+        GUI.enabled = hudEnabled;
+        DrawShop(width, height);
     }
 
     void DrawEnemyHealthBars(float width, float height, float scale)
@@ -121,7 +125,7 @@ public partial class ForestGame
             return $"{ActiveNames[id]} - {spells[id].mana} mana - {spells[id].cooldown:0.##}s cooldown\n{effect}";
         }
         Weapon weapon = weapons[id];
-        return $"{weapon.name} - {weapon.damage} damage\nAim {weapon.range} blocks - Travel {weapon.bulletRange}\n{weapon.attacksPerSecond:0.##} attacks per second";
+        return $"{weapon.name} - {weapon.damage + baseDamageBonus} damage\nAim {weapon.range} blocks - Travel {weapon.bulletRange}\n{weapon.attacksPerSecond:0.##} attacks per second";
     }
 
     string NearbyPrompt()

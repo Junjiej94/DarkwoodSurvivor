@@ -5,7 +5,8 @@ public partial class ForestGame
     [Header("Developer tools (Editor and Development Builds only)")]
     public bool enableDeveloperTools = true;
     [Min(3)] public float bossTeleportDistance = 6;
-    bool developerPanel;
+    bool developerPanel, developerEditingWave, clearDeveloperFocus;
+    string developerWaveInput = "1";
     string developerStatus = "";
     bool DeveloperAvailable => enableDeveloperTools && (Application.isEditor || Debug.isDebugBuild);
     bool DeveloperCanAct => !choosing && !dead && !won;
@@ -16,6 +17,9 @@ public partial class ForestGame
         if (Input.GetKeyDown(KeyCode.F8))
         {
             developerPanel = !developerPanel;
+            developerWaveInput = stage.ToString();
+            clearDeveloperFocus = true;
+            developerEditingWave = false;
             return true;
         }
         if (!DeveloperCanAct) return false;
@@ -29,7 +33,22 @@ public partial class ForestGame
             DeveloperTeleportBoss();
             return true;
         }
-        return false;
+        return developerPanel && developerEditingWave;
+    }
+
+    void DeveloperSetWave()
+    {
+        if (!DeveloperAvailable || !DeveloperCanAct || NarrativeActive) return;
+        if (!int.TryParse(developerWaveInput, out int requested) || requested < 1 || requested > 100)
+        {
+            developerStatus = "Enter a wave number from 1 to 100.";
+            return;
+        }
+        stage = requested;
+        stageRemaining = Mathf.Max(1, stageSeconds);
+        developerStatus = $"Wave set to {stage}. Countdown restarted.";
+        GUI.FocusControl(null);
+        developerEditingWave = false;
     }
 
     void DeveloperNextFloor()
@@ -106,12 +125,17 @@ public partial class ForestGame
     void DrawDeveloperPanel(float width)
     {
         if (!DeveloperAvailable) return;
+        if (clearDeveloperFocus)
+        {
+            GUI.FocusControl(null);
+            clearDeveloperFocus = false;
+        }
         if (!developerPanel)
         {
             GUI.Label(new Rect(width - 160, 49, 150, 24), "F8  Developer tools");
             return;
         }
-        Rect panel = new Rect(width - 270, 82, 258, 154);
+        Rect panel = new Rect(width - 270, 82, 258, 235);
         GUI.Box(panel, "Developer tools · F8 to close");
         bool enabled = GUI.enabled;
         GUI.enabled = enabled && DeveloperCanAct && room < 3;
@@ -120,8 +144,17 @@ public partial class ForestGame
         GUI.enabled = enabled && DeveloperCanAct && boss != null && boss.hp > 0;
         if (GUI.Button(new Rect(panel.x + 10, panel.y + 62, 238, 28), "F10 · Teleport near boss"))
             DeveloperTeleportBoss();
+        GUI.enabled = enabled && DeveloperCanAct && !NarrativeActive;
+        GUI.Label(new Rect(panel.x + 10, panel.y + 98, 106, 24), $"Wave: {stage}");
+        GUI.SetNextControlName("DeveloperWaveInput");
+        developerWaveInput = GUI.TextField(new Rect(panel.x + 120, panel.y + 98, 128, 24),
+            developerWaveInput, 3);
+        developerEditingWave = GUI.GetNameOfFocusedControl() == "DeveloperWaveInput";
+        if (GUI.Button(new Rect(panel.x + 10, panel.y + 128, 238, 28), "Set wave number"))
+            DeveloperSetWave();
         GUI.enabled = enabled;
-        GUI.Label(new Rect(panel.x + 10, panel.y + 97, 238, 48), developerStatus,
+        GUI.Label(new Rect(panel.x + 10, panel.y + 159, 238, 22), "Editing pauses gameplay. Apply to resume.");
+        GUI.Label(new Rect(panel.x + 10, panel.y + 184, 238, 48), developerStatus,
             new GUIStyle(GUI.skin.label) { wordWrap = true });
     }
 }
