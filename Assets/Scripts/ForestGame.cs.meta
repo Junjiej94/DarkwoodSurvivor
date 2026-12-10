@@ -1,2 +1,56 @@
 fileFormatVersion: 2
 guid: 44eb0a975a2704748823ae84c70b2212
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerPrefab: {instanceID: 0}
+  - meleePrefab: {instanceID: 0}
+  - rangedPrefab: {instanceID: 0}
+  - minibossPrefab: {instanceID: 0}
+  - bossPrefab: {instanceID: 0}
+  - caveMap: {instanceID: 0}
+  - caveFloor: {instanceID: 0}
+  - caveRock: {instanceID: 0}
+  - caveRubble: {instanceID: 0}
+  - caveBat: {instanceID: 0}
+  - caveSpider: {instanceID: 0}
+  - caveMiniboss: {instanceID: 0}
+  - caveBoss: {instanceID: 0}
+  - caveBatPrefab: {instanceID: 0}
+  - caveSpiderPrefab: {instanceID: 0}
+  - caveMinibossPrefab: {instanceID: 0}
+  - caveBossPrefab: {instanceID: 0}
+  - forestMap: {instanceID: 0}
+  - lootTable: {instanceID: 0}
+  - uiFont: {instanceID: 0}
+  - background: {instanceID: 0}
+  - grass: {instanceID: 0}
+  - tree: {instanceID: 0}
+  - stump: {instanceID: 0}
+  - playerArt: {instanceID: 0}
+  - chestArt: {instanceID: 0}
+  - bossArt: {instanceID: 0}
+  - miniArt: {instanceID: 0}
+  - meleeArt: {instanceID: 0}
+  - rangedArt: {instanceID: 0}
+  - goldArt: {instanceID: 0}
+  - heartArt: {instanceID: 0}
+  - xpArt: {instanceID: 0}
+  - manaArt: {instanceID: 0}
+  - staminaArt: {instanceID: 0}
+  - bookArt: {instanceID: 0}
+  - backgroundMusic: {instanceID: 0}
+  - selectSfx: {instanceID: 0}
+  - swingWeaponSfx: {instanceID: 0}
+  - chestOpenSfx: {instanceID: 0}
+  - hitHurtSfx: {instanceID: 0}
+  - powerUpSfx: {instanceID: 0}
+  - playerShootSfx: {instanceID: 0}
+  - enemyShootSfx: {instanceID: 0}
+  - pickupSfx: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

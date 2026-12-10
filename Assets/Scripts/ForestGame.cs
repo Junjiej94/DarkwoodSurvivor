@@ -52,6 +52,11 @@ public partial class ForestGame : MonoBehaviour
     public Sprite background, grass, tree, stump, playerArt, chestArt, bossArt, miniArt, meleeArt, rangedArt;
     public Sprite goldArt, heartArt, xpArt, manaArt, staminaArt, bookArt;
     public Sprite[] activeArt = new Sprite[3], passiveArt = new Sprite[3];
+    [Header("Audio")]
+    public AudioClip backgroundMusic;
+    [Range(0f, 1f)] public float musicVolume = 0.25f;
+    public AudioClip selectSfx, swingWeaponSfx, chestOpenSfx, hitHurtSfx, powerUpSfx;
+    public AudioClip playerShootSfx, enemyShootSfx, pickupSfx;
     [Header("Weapons: sword, staff, bow, pistol, then optional loot weapons")]
     public Weapon[] weapons = {
         new Weapon("Sword", 6, 1.6f, 1.6f, 2), new Weapon("Staff", 5, 10, 12, 1.5f),
@@ -86,6 +91,7 @@ public partial class ForestGame : MonoBehaviour
     Camera view;
     Chest opening;
     Transform visuals;
+    AudioSource sfxSource, musicSource;
     double Needed => Math.Round(10 * Math.Exp(level), MidpointRounding.AwayFromZero) * 5;
 
     void Awake()
@@ -95,6 +101,7 @@ public partial class ForestGame : MonoBehaviour
         view.orthographic = true;
         view.orthographicSize = 8;
         view.backgroundColor = new Color(.09f, .16f, .12f);
+        SetupAudio();
         solid = MakeSprite(false);
         ringSprite = MakeSprite(true);
         LoadCaveArt();
@@ -103,6 +110,27 @@ public partial class ForestGame : MonoBehaviour
         LoadEnemyWalkAnimations();
         ReadLoot();
         Restart();
+    }
+
+    void SetupAudio()
+    {
+        sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+
+        musicSource = gameObject.AddComponent<AudioSource>();
+        musicSource.playOnAwake = false;
+        musicSource.loop = true;
+        musicSource.volume = musicVolume;
+        if (backgroundMusic)
+        {
+            musicSource.clip = backgroundMusic;
+            musicSource.Play();
+        }
+    }
+
+    void PlaySfx(AudioClip clip, float volume = 1f)
+    {
+        if (clip && sfxSource) sfxSource.PlayOneShot(clip, volume);
     }
 
     Sprite MakeSprite(bool ring)
@@ -182,7 +210,13 @@ public partial class ForestGame : MonoBehaviour
         for (int i = 0; i < 3; i++)
         {
             if (!Input.GetKeyDown(NumberKeys[i])) continue;
-            if (choosing) { slots[0] = i; choosing = false; return; }
+            if (choosing)
+            {
+                slots[0] = i;
+                choosing = false;
+                PlaySfx(selectSfx);
+                return;
+            }
             if (slots[i] >= 0) selected = i;
         }
         if (choosing) return;
@@ -225,6 +259,7 @@ public partial class ForestGame : MonoBehaviour
         int absorbed = Mathf.Min(shield, damage);
         shield -= absorbed;
         hp = Mathf.Max(0, hp - damage + absorbed);
+        PlaySfx(hitHurtSfx);
         dead = hp == 0;
         if (playerAnimation)
         {
@@ -236,14 +271,17 @@ public partial class ForestGame : MonoBehaviour
     void GainXp(int amount)
     {
         xp += amount;
+        bool leveledUp = false;
         while (xp >= Needed)
         {
             xp -= Needed;
             level++;
+            leveledUp = true;
             maxHp++;
             hp = Mathf.Min(maxHp, hp + (passive == 1 ? 2 : 1));
             if (level % 5 == 0) { maxShield++; shield++; }
         }
+        if (leveledUp) PlaySfx(powerUpSfx);
     }
 
     void FireWeapon()
@@ -259,16 +297,23 @@ public partial class ForestGame : MonoBehaviour
         ResetShield();
         if (slots[selected] == 0)
         {
+            PlaySfx(swingWeaponSfx);
             if (target != null && Vector2.Distance(position, target.point) <= weapon.bulletRange)
                 DamageEnemy(target, weapon.damage);
             SpawnShot(position, direction, 0, .65f, true, new Color(1, .95f, .65f), visible: false);
         }
         else if (slots[selected] == 1)
+        {
+            PlaySfx(swingWeaponSfx);
             SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.white, false,
                 ProjectileSprite("Projectiles/staff_magic_orb", ref staffMagicOrb), .35f);
+        }
         else if (slots[selected] == 2)
+        {
+            PlaySfx(playerShootSfx);
             SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.white, false,
                 ProjectileSprite("Projectiles/bow_arrow", ref bowArrow), .8f, true);
+        }
         else SpawnShot(position, direction, weapon.damage, weapon.bulletRange, true, Color.yellow);
     }
 

@@ -101,6 +101,7 @@ public partial class ForestGame
                 case "mana": mana = Mathf.Min(100, mana + drop.count); break;
                 case "heart": hp = Mathf.Min(maxHp, hp + drop.count); break;
             }
+            PlaySfx(pickupSfx);
             RemoveDrop(drop);
         }
     }
@@ -126,6 +127,7 @@ public partial class ForestGame
         else if (drop.id == "stamina") staminaEnd = time + staminaSeconds;
         else if (Random.Range(0, 2) == 0) active = Random.Range(0, 3);
         else passive = Random.Range(0, 3);
+        PlaySfx(pickupSfx);
         RemoveDrop(drop);
     }
 
@@ -203,6 +205,7 @@ public partial class ForestGame
         progress += dt;
         if (progress < chestSeconds[opening.tier]) return;
         opening.open = true;
+        PlaySfx(chestOpenSfx);
         LootEntry[] entries = loot[opening.tier];
         var weights = new float[entries.Length];
         for (int i = 0; i < weights.Length; i++) weights[i] = entries[i].weight;

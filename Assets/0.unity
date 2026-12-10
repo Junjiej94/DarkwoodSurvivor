@@ -210,6 +210,16 @@ MonoBehaviour:
   - {fileID: -305129039782656158, guid: 331421bfd504342cbaad5701cb7eeac8, type: 3}
   - {fileID: -8133100433662427944, guid: eabaf22e461044f11a501fe956eae78a, type: 3}
   - {fileID: -8133100433662427944, guid: eabaf22e461044f11a501fe956eae78a, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: 902c1712e2ccb4075a9086883f75f85e, type: 3}
+  musicVolume: 0.25
+  selectSfx: {fileID: 8300000, guid: c1dce83a558bf405db00f71497c6e9eb, type: 3}
+  swingWeaponSfx: {fileID: 8300000, guid: 10b0a79eb86514aa0aa9ca59e4b91bd4, type: 3}
+  chestOpenSfx: {fileID: 8300000, guid: b802ebfcd8c244e8a9c7ab45ce98c778, type: 3}
+  hitHurtSfx: {fileID: 8300000, guid: 2b78ce6f0738e46e694b91e150ef5fb5, type: 3}
+  powerUpSfx: {fileID: 8300000, guid: 2806bb1d337684a1db1aff34e5e99cf1, type: 3}
+  playerShootSfx: {fileID: 8300000, guid: 39020ad9f8eda4b999779dc0917e0f50, type: 3}
+  enemyShootSfx: {fileID: 8300000, guid: e2e6a17d77a654ec29bd088cdcb1f6a4, type: 3}
+  pickupSfx: {fileID: 8300000, guid: 85341978820544831bb9acbb742fec29, type: 3}
   weapons:
   - name: Sword
     damage: 6
